@@ -39,10 +39,10 @@ public class AppendixGotoUrlConverterResultInfo  {
 
   public static final String SERIALIZED_NAME_GOTO = "goto";
   @SerializedName(SERIALIZED_NAME_GOTO)
-  private String goto;
+  private String _goto;
 
-  public AppendixGotoUrlConverterResultInfo goto(String goto) {
-    this.goto = goto;
+  public AppendixGotoUrlConverterResultInfo _goto(String _goto) {
+    this._goto = _goto;
     return this;
   }
 
@@ -52,11 +52,11 @@ public class AppendixGotoUrlConverterResultInfo  {
    */
   @javax.annotation.Nullable
   public String getGoto() {
-    return goto;
+    return _goto;
   }
 
-  public void setGoto(String goto) {
-    this.goto = goto;
+  public void setGoto(String _goto) {
+    this._goto = _goto;
   }
 
 
@@ -126,7 +126,7 @@ public class AppendixGotoUrlConverterResultInfo  {
     AppendixGotoUrlConverterResultInfo appendixGotoUrlConverterResultInfo = (AppendixGotoUrlConverterResultInfo) o;
     return
 
-        Objects.equals(this.goto, appendixGotoUrlConverterResultInfo.goto) &&
+        Objects.equals(this._goto, appendixGotoUrlConverterResultInfo._goto) &&
         Objects.equals(this.url, appendixGotoUrlConverterResultInfo.url);  
     
   }
@@ -137,7 +137,7 @@ public class AppendixGotoUrlConverterResultInfo  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(goto, url);
+  return Objects.hash(_goto, url);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -152,7 +152,7 @@ public class AppendixGotoUrlConverterResultInfo  {
     StringBuilder sb = new StringBuilder();
     sb.append("class AppendixGotoUrlConverterResultInfo {\n");
 
-    sb.append("    goto: ").append(toIndentedString(goto)).append("\n");
+    sb.append("    _goto: ").append(toIndentedString(_goto)).append("\n");
     sb.append("    url: ").append(toIndentedString(url)).append("\n");
     sb.append("}");
     return sb.toString();
