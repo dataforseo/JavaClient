@@ -83,6 +83,29 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public StocksBoxSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -312,6 +335,7 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, stocksBoxSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, stocksBoxSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, stocksBoxSerpElementItem.page) &&
         Objects.equals(this.title, stocksBoxSerpElementItem.title) &&
         Objects.equals(this.source, stocksBoxSerpElementItem.source) &&
         Objects.equals(this.snippet, stocksBoxSerpElementItem.snippet) &&
@@ -330,7 +354,7 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, source, snippet, price, url, domain, table, graph);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, source, snippet, price, url, domain, table, graph);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -347,6 +371,7 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    source: ").append(toIndentedString(source)).append("\n");
     sb.append("    snippet: ").append(toIndentedString(snippet)).append("\n");
@@ -378,7 +403,6 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -386,6 +410,8 @@ public class StocksBoxSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

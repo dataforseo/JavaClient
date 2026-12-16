@@ -59,8 +59,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     BacklinksApi apiInstance = new BacklinksApi(defaultClient);
     BacklinksIdListRequestInfo model = new BacklinksIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:20:40 +00:00")
-        .datetimeTo("2026-11-21 16:20:40 +00:00")
+        .datetimeFrom("2026-12-13 08:41:30 +00:00")
+        .datetimeTo("2026-12-15 08:41:30 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")
@@ -422,8 +422,8 @@ public class Example {
     BacklinksApi apiInstance = new BacklinksApi(defaultClient);
     BacklinksHistoryLiveRequestInfo model = new BacklinksHistoryLiveRequestInfo()
         .target("cnn.com")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22");
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16");
     BacklinksHistoryLiveResponseInfo response = apiInstance.historyLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {
@@ -1233,8 +1233,8 @@ public class Example {
     BacklinksApi apiInstance = new BacklinksApi(defaultClient);
     BacklinksTimeseriesSummaryLiveRequestInfo model = new BacklinksTimeseriesSummaryLiveRequestInfo()
         .target("dataforseo.com")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22")
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16")
         .groupRange("month");
     BacklinksTimeseriesSummaryLiveResponseInfo response = apiInstance.timeseriesSummaryLive(List.of(model));
     System.out.println(result);
@@ -1306,8 +1306,8 @@ public class Example {
     BacklinksApi apiInstance = new BacklinksApi(defaultClient);
     BacklinksTimeseriesNewLostSummaryLiveRequestInfo model = new BacklinksTimeseriesNewLostSummaryLiveRequestInfo()
         .target("dataforseo.com")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22")
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16")
         .groupRange("month");
     BacklinksTimeseriesNewLostSummaryLiveResponseInfo response = apiInstance.timeseriesNewLostSummaryLive(List.of(model));
     System.out.println(result);
@@ -1714,7 +1714,7 @@ public class Example {
             "https://stackoverflow.com/",
             "www.trustpilot.com"
         ))
-        .dateFrom("2026-08-22");
+        .dateFrom("2026-09-16");
     BacklinksBulkNewLostBacklinksLiveResponseInfo response = apiInstance.bulkNewLostBacklinksLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {
@@ -1796,7 +1796,7 @@ public class Example {
             "https://stackoverflow.com/",
             "www.trustpilot.com"
         ))
-        .dateFrom("2026-08-22");
+        .dateFrom("2026-09-16");
     BacklinksBulkNewLostReferringDomainsLiveResponseInfo response = apiInstance.bulkNewLostReferringDomainsLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {

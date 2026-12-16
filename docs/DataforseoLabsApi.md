@@ -83,8 +83,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     DataforseoLabsApi apiInstance = new DataforseoLabsApi(defaultClient);
     DataforseoLabsIdListRequestInfo model = new DataforseoLabsIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:18:23 +00:00")
-        .datetimeTo("2026-11-21 16:18:23 +00:00")
+        .datetimeFrom("2026-12-13 08:37:09 +00:00")
+        .datetimeTo("2026-12-15 08:37:09 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")
@@ -1336,8 +1336,8 @@ public class Example {
             "13418",
             "11494"
         ))
-        .firstDate("2026-08-22")
-        .secondDate("2026-10-22")
+        .firstDate("2026-09-16")
+        .secondDate("2026-11-16")
         .limit(3);
     DataforseoLabsGoogleDomainMetricsByCategoriesLiveResponseInfo response = apiInstance.googleDomainMetricsByCategoriesLive(List.of(model));
     System.out.println(result);
@@ -2031,8 +2031,8 @@ public class Example {
         .keyword("albert einstein")
         .locationCode(2840)
         .languageCode("en")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22");
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16");
     DataforseoLabsGoogleHistoricalSerpsLiveResponseInfo response = apiInstance.googleHistoricalSerpsLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {
@@ -2105,8 +2105,8 @@ public class Example {
         .target("dataforseo.com")
         .locationCode(2840)
         .languageCode("en")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22");
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16");
     DataforseoLabsGoogleHistoricalRankOverviewLiveResponseInfo response = apiInstance.googleHistoricalRankOverviewLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {
@@ -2416,8 +2416,8 @@ public class Example {
         ))
         .locationCode(2840)
         .languageCode("en")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22")
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16")
         .itemTypes(List.of(
             "organic",
             "paid"

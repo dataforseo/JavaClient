@@ -73,8 +73,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     MerchantApi apiInstance = new MerchantApi(defaultClient);
     MerchantIdListRequestInfo model = new MerchantIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:24:56 +00:00")
-        .datetimeTo("2026-11-21 16:24:56 +00:00")
+        .datetimeFrom("2026-12-13 08:49:02 +00:00")
+        .datetimeTo("2026-12-15 08:49:02 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")

@@ -83,6 +83,29 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public PaidSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_DOMAIN = "domain";
   @SerializedName(SERIALIZED_NAME_DOMAIN)
   private String domain;
@@ -277,7 +300,7 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
   /**
-   * <em>properties detected for the SERP element</em><br>lists the properties that are true for this element<br>each value in the array represents a detected property <br>example:<br>if <code>is_image</code> is present in the array, the element contains an image<br>possible values in the array:<br><code>is_image</code>, <code>is_video</code>, <code>is_featured_snippet</code>, <code>amp_version</code>, <code>is_malicious</code>, <code>is_web_story</code>, <code>is_highly_cited</code>, <code>from_web</code><br>equals <code>null</code> if none of the properties are detected for the element<br>learn more about the <code>checks</code> array in <a href='https://dataforseo.com/help-center/whats-a-checks-array-in-the-google-organic-serp-api' target='_blank'>this Help Center article</a>
+   * <em>properties detected for the SERP element</em><br>lists the properties that are true for this element<br>each value in the array represents a detected property <br>example:<br>if <code>is_image</code> is present in the array, the element contains an image<br>possible values in the array:<br><code>is_image</code>, <code>is_video</code>, <code>is_featured_snippet</code>, <code>amp_version</code>, <code>is_malicious</code>, <code>is_web_story</code>, <code>is_highly_cited</code>, <code>from_web</code>, <code>is_store</code><br>equals <code>null</code> if none of the properties are detected for the element<br>learn more about the <code>checks</code> array in <a href='https://dataforseo.com/help-center/whats-a-checks-array-in-the-google-organic-serp-api' target='_blank'>this Help Center article</a>
    * @return checks
    */
   @javax.annotation.Nullable
@@ -496,6 +519,7 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, paidSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, paidSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, paidSerpElementItem.page) &&
         Objects.equals(this.domain, paidSerpElementItem.domain) &&
         Objects.equals(this.title, paidSerpElementItem.title) &&
         Objects.equals(this.description, paidSerpElementItem.description) &&
@@ -522,7 +546,7 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, domain, title, description, url, breadcrumb, websiteName, isImage, isVideo, checks, images, highlighted, extra, descriptionRows, links, price, rating);
+  return Objects.hash(rankGroup, rankAbsolute, page, domain, title, description, url, breadcrumb, websiteName, isImage, isVideo, checks, images, highlighted, extra, descriptionRows, links, price, rating);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -539,6 +563,7 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    domain: ").append(toIndentedString(domain)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
@@ -578,7 +603,6 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -586,6 +610,8 @@ public class PaidSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("domain");
     

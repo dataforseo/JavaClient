@@ -198,29 +198,6 @@ public class AppendixBusinessDataPriceData  {
   }
 
 
-  public static final String SERIALIZED_NAME_TRIPADVISOR = "tripadvisor";
-  @SerializedName(SERIALIZED_NAME_TRIPADVISOR)
-  private AppendixTrBusinessDataPriceDataInfo tripadvisor;
-
-  public AppendixBusinessDataPriceData tripadvisor(AppendixTrBusinessDataPriceDataInfo tripadvisor) {
-    this.tripadvisor = tripadvisor;
-    return this;
-  }
-
-  /**
-   * 
-   * @return tripadvisor
-   */
-  @javax.annotation.Nullable
-  public AppendixTrBusinessDataPriceDataInfo getTripadvisor() {
-    return tripadvisor;
-  }
-
-  public void setTripadvisor(AppendixTrBusinessDataPriceDataInfo tripadvisor) {
-    this.tripadvisor = tripadvisor;
-  }
-
-
   public static final String SERIALIZED_NAME_TRUSTPILOT = "trustpilot";
   @SerializedName(SERIALIZED_NAME_TRUSTPILOT)
   private AppendixTrBusinessDataPriceDataInfo trustpilot;
@@ -241,6 +218,29 @@ public class AppendixBusinessDataPriceData  {
 
   public void setTrustpilot(AppendixTrBusinessDataPriceDataInfo trustpilot) {
     this.trustpilot = trustpilot;
+  }
+
+
+  public static final String SERIALIZED_NAME_TRIPADVISOR = "tripadvisor";
+  @SerializedName(SERIALIZED_NAME_TRIPADVISOR)
+  private AppendixTrBusinessDataPriceDataInfo tripadvisor;
+
+  public AppendixBusinessDataPriceData tripadvisor(AppendixTrBusinessDataPriceDataInfo tripadvisor) {
+    this.tripadvisor = tripadvisor;
+    return this;
+  }
+
+  /**
+   * 
+   * @return tripadvisor
+   */
+  @javax.annotation.Nullable
+  public AppendixTrBusinessDataPriceDataInfo getTripadvisor() {
+    return tripadvisor;
+  }
+
+  public void setTripadvisor(AppendixTrBusinessDataPriceDataInfo tripadvisor) {
+    this.tripadvisor = tripadvisor;
   }
 
 
@@ -317,8 +317,8 @@ public class AppendixBusinessDataPriceData  {
         Objects.equals(this.idList, appendixBusinessDataPriceData.idList) &&
         Objects.equals(this.languages, appendixBusinessDataPriceData.languages) &&
         Objects.equals(this.locations, appendixBusinessDataPriceData.locations) &&
-        Objects.equals(this.tripadvisor, appendixBusinessDataPriceData.tripadvisor) &&
         Objects.equals(this.trustpilot, appendixBusinessDataPriceData.trustpilot) &&
+        Objects.equals(this.tripadvisor, appendixBusinessDataPriceData.tripadvisor) &&
         Objects.equals(this.tasksReady, appendixBusinessDataPriceData.tasksReady);  
     
   }
@@ -329,7 +329,7 @@ public class AppendixBusinessDataPriceData  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(availableFilters, businessListings, errors, google, idList, languages, locations, tripadvisor, trustpilot, tasksReady);
+  return Objects.hash(availableFilters, businessListings, errors, google, idList, languages, locations, trustpilot, tripadvisor, tasksReady);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -351,8 +351,8 @@ public class AppendixBusinessDataPriceData  {
     sb.append("    idList: ").append(toIndentedString(idList)).append("\n");
     sb.append("    languages: ").append(toIndentedString(languages)).append("\n");
     sb.append("    locations: ").append(toIndentedString(locations)).append("\n");
-    sb.append("    tripadvisor: ").append(toIndentedString(tripadvisor)).append("\n");
     sb.append("    trustpilot: ").append(toIndentedString(trustpilot)).append("\n");
+    sb.append("    tripadvisor: ").append(toIndentedString(tripadvisor)).append("\n");
     sb.append("    tasksReady: ").append(toIndentedString(tasksReady)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -391,9 +391,9 @@ public class AppendixBusinessDataPriceData  {
     
     openapiFields.add("locations");
     
-    openapiFields.add("tripadvisor");
-    
     openapiFields.add("trustpilot");
+    
+    openapiFields.add("tripadvisor");
     
     openapiFields.add("tasks_ready");
     

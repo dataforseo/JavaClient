@@ -185,7 +185,7 @@ public class DataLabsStocksBoxSerpElementItem  extends BaseDataforseoLabsApiElem
   }
 
   /**
-   * <em>table element</em>
+   * <em>table present in the element</em><br>            the header and content of the table present in the element
    * @return table
    */
   @javax.annotation.Nullable

@@ -83,6 +83,29 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public PeopleAlsoAskSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_ITEMS = "items";
   @SerializedName(SERIALIZED_NAME_ITEMS)
   private List<PeopleAlsoAskElement> items;
@@ -151,6 +174,7 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, peopleAlsoAskSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, peopleAlsoAskSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, peopleAlsoAskSerpElementItem.page) &&
         Objects.equals(this.items, peopleAlsoAskSerpElementItem.items) && 
         super.equals(o);
     
@@ -162,7 +186,7 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -179,6 +203,7 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -203,7 +228,6 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -211,6 +235,8 @@ public class PeopleAlsoAskSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("items");
     

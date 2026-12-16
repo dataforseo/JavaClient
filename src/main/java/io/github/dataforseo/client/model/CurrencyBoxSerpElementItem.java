@@ -83,6 +83,29 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public CurrencyBoxSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_VALUE = "value";
   @SerializedName(SERIALIZED_NAME_VALUE)
   private Double value;
@@ -185,7 +208,7 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
   /**
-   * <em>date and time when the result was published</em><br>in the UTC format: “yyyy-mm-dd hh-mm-ss +00:00”<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
+   * <em>date and time when the result was published</em><br>in the UTC format: 'yyyy-mm-dd hh-mm-ss +00:00'<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
    * @return timestamp
    */
   @javax.annotation.Nullable
@@ -289,6 +312,7 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, currencyBoxSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, currencyBoxSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, currencyBoxSerpElementItem.page) &&
         Objects.equals(this.value, currencyBoxSerpElementItem.value) &&
         Objects.equals(this.convertedValue, currencyBoxSerpElementItem.convertedValue) &&
         Objects.equals(this.currency, currencyBoxSerpElementItem.currency) &&
@@ -306,7 +330,7 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, value, convertedValue, currency, convertedCurrency, timestamp, table, graph);
+  return Objects.hash(rankGroup, rankAbsolute, page, value, convertedValue, currency, convertedCurrency, timestamp, table, graph);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -323,6 +347,7 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    value: ").append(toIndentedString(value)).append("\n");
     sb.append("    convertedValue: ").append(toIndentedString(convertedValue)).append("\n");
     sb.append("    currency: ").append(toIndentedString(currency)).append("\n");
@@ -353,7 +378,6 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -361,6 +385,8 @@ public class CurrencyBoxSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("value");
     

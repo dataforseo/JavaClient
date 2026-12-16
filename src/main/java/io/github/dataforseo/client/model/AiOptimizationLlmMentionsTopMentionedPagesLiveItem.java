@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>URL of a found page</em><br>the URL of a page found in LLM mentions for the specified target
+   * URL of a found pagethe URL of a page found in LLM mentions for the specified target
    * @return page
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>location-based grouping</em><br>array of objects containing mention metrics segmented by geographical location
+   * location-based groupingarray of objects containing mention metrics segmented by geographical location
    * @return location
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>language-based grouping</em><br>array of objects containing mention metrics segmented by content language
+   * language-based groupingarray of objects containing mention metrics segmented by content language
    * @return language
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>platform-based grouping</em><br>array of group elements containing mention metrics segmented by AI platform
+   * platform-based groupingarray of group elements containing mention metrics segmented by AI platform
    * @return platform
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>found top source domains relevant to the target</em><br>array of objects containing data on top domains that are cited as sources in LLM responses<br>learn more about the sources and how to retrieve LLM citation data at our <a href='https://dataforseo.com/help-center/how-to-get-llm-citation-data-with-llm-mentions-api' target='_blank'>Help Center</a>
+   * found top source domains relevant to the targetarray of objects containing data on top domains that are cited as sources in LLM responseslearn more about the sources and how to retrieve LLM citation data at our Help Center
    * @return sourcesDomain
    */
   @javax.annotation.Nullable
@@ -162,7 +162,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>found top search results domains relevant to the target</em><br>array of objects containing data on top domains that appear in search results related to LLM queries;<br><strong>Note:</strong> available only for <code>chat_gpt</code>
+   * found top search results domains relevant to the targetarray of objects containing data on top domains that appear in search results related to LLM queries;Note: available only for chat_gpt
    * @return searchResultsDomain
    */
   @javax.annotation.Nullable
@@ -185,7 +185,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>data on brand entities relevant to the target</em><br>array of objects containing data on brand entity titles that appear in search results related to LLM queries;<br><strong>Note:</strong> available only for <code>chat_gpt</code>
+   * data on brand entities relevant to the targetarray of objects containing data on brand entity titles that appear in search results related to LLM queries;Note: available only for chat_gpt
    * @return brandEntitiesTitle
    */
   @javax.annotation.Nullable
@@ -208,7 +208,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>data on brand entities relevant to the target</em><br>array of objects containing data on brand entity categories that appear in search results related to LLM queries;<br><strong>Note:</strong> available only for <code>chat_gpt</code>
+   * data on brand entities relevant to the targetarray of objects containing data on brand entity categories that appear in search results related to LLM queries;Note: available only for chat_gpt
    * @return brandEntitiesCategory
    */
   @javax.annotation.Nullable
@@ -231,7 +231,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiveItem  {
   }
 
   /**
-   * <em>aggregated mentions metrics summary</em><br>contains overall aggregated LLM mention metrics across all dimensions
+   * aggregated mentions metrics summarycontains overall aggregated LLM mention metrics across all dimensions
    * @return total
    */
   @javax.annotation.Nullable

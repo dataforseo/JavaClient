@@ -83,6 +83,29 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public ProductConsiderationsSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -174,6 +197,7 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
 
         Objects.equals(this.rankGroup, productConsiderationsSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, productConsiderationsSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, productConsiderationsSerpElementItem.page) &&
         Objects.equals(this.title, productConsiderationsSerpElementItem.title) &&
         Objects.equals(this.items, productConsiderationsSerpElementItem.items) && 
         super.equals(o);
@@ -186,7 +210,7 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -203,6 +227,7 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
     sb.append("}");
@@ -228,7 +253,6 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -236,6 +260,8 @@ public class ProductConsiderationsSerpElementItem  extends BaseSerpApiElementIte
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

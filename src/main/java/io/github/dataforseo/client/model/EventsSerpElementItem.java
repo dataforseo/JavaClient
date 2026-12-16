@@ -83,6 +83,29 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public EventsSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -197,6 +220,7 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, eventsSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, eventsSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, eventsSerpElementItem.page) &&
         Objects.equals(this.title, eventsSerpElementItem.title) &&
         Objects.equals(this.url, eventsSerpElementItem.url) &&
         Objects.equals(this.items, eventsSerpElementItem.items) && 
@@ -210,7 +234,7 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, url, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, url, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -227,6 +251,7 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    url: ").append(toIndentedString(url)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
@@ -253,7 +278,6 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -261,6 +285,8 @@ public class EventsSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

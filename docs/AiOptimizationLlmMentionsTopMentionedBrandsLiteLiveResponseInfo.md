@@ -5,4 +5,4 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-**tasks** | **List<AiOptimizationLlmMentionsTopMentionedBrandsLiteLiveTaskInfo>** | <em>array of tasks</em> |[optional]|
+**tasks** | **List<AiOptimizationLlmMentionsTopMentionedBrandsLiteLiveTaskInfo>** | array of tasks |[optional]|

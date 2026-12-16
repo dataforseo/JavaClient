@@ -108,9 +108,9 @@ public class DataLabsLocalServicesSerpElementItem  extends BaseDataforseoLabsApi
 
   public static final String SERIALIZED_NAME_ITEMS = "items";
   @SerializedName(SERIALIZED_NAME_ITEMS)
-  private Object items;
+  private List<LocalServicesElement> items;
 
-  public DataLabsLocalServicesSerpElementItem items(Object items) {
+  public DataLabsLocalServicesSerpElementItem items(List<LocalServicesElement> items) {
     this.items = items;
     return this;
   }
@@ -120,11 +120,11 @@ public class DataLabsLocalServicesSerpElementItem  extends BaseDataforseoLabsApi
    * @return items
    */
   @javax.annotation.Nullable
-  public Object getItems() {
+  public List<LocalServicesElement> getItems() {
     return items;
   }
 
-  public void setItems(Object items) {
+  public void setItems(List<LocalServicesElement> items) {
     this.items = items;
   }
 

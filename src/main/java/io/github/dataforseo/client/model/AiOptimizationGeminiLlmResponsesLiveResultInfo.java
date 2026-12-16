@@ -200,9 +200,9 @@ public class AiOptimizationGeminiLlmResponsesLiveResultInfo  {
 
   public static final String SERIALIZED_NAME_ITEMS = "items";
   @SerializedName(SERIALIZED_NAME_ITEMS)
-  private List<BaseAiOptimizationLlmResponseElementItem> items;
+  private List<MessageAiOptimizationLlmResponseElementItem> items;
 
-  public AiOptimizationGeminiLlmResponsesLiveResultInfo items(List<BaseAiOptimizationLlmResponseElementItem> items) {
+  public AiOptimizationGeminiLlmResponsesLiveResultInfo items(List<MessageAiOptimizationLlmResponseElementItem> items) {
     this.items = items;
     return this;
   }
@@ -212,11 +212,11 @@ public class AiOptimizationGeminiLlmResponsesLiveResultInfo  {
    * @return items
    */
   @javax.annotation.Nullable
-  public List<BaseAiOptimizationLlmResponseElementItem> getItems() {
+  public List<MessageAiOptimizationLlmResponseElementItem> getItems() {
     return items;
   }
 
-  public void setItems(List<BaseAiOptimizationLlmResponseElementItem> items) {
+  public void setItems(List<MessageAiOptimizationLlmResponseElementItem> items) {
     this.items = items;
   }
 

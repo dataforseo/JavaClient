@@ -37,6 +37,29 @@ import io.github.dataforseo.client.JSON;
 public class KnowledgeGraphAiOverviewItemSerpElementItem  extends BaseSerpApiElementItem  {
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public KnowledgeGraphAiOverviewItemSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_ASYNCHRONOUS_AI_OVERVIEW = "asynchronous_ai_overview";
   @SerializedName(SERIALIZED_NAME_ASYNCHRONOUS_AI_OVERVIEW)
   private Boolean asynchronousAiOverview;
@@ -149,6 +172,7 @@ public class KnowledgeGraphAiOverviewItemSerpElementItem  extends BaseSerpApiEle
     KnowledgeGraphAiOverviewItemSerpElementItem knowledgeGraphAiOverviewItemSerpElementItem = (KnowledgeGraphAiOverviewItemSerpElementItem) o;
     return
 
+        Objects.equals(this.page, knowledgeGraphAiOverviewItemSerpElementItem.page) &&
         Objects.equals(this.asynchronousAiOverview, knowledgeGraphAiOverviewItemSerpElementItem.asynchronousAiOverview) &&
         Objects.equals(this.items, knowledgeGraphAiOverviewItemSerpElementItem.items) &&
         Objects.equals(this.references, knowledgeGraphAiOverviewItemSerpElementItem.references) && 
@@ -162,7 +186,7 @@ public class KnowledgeGraphAiOverviewItemSerpElementItem  extends BaseSerpApiEle
 
   @Override
   public int hashCode() {
-  return Objects.hash(asynchronousAiOverview, items, references);
+  return Objects.hash(page, asynchronousAiOverview, items, references);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -177,6 +201,7 @@ public class KnowledgeGraphAiOverviewItemSerpElementItem  extends BaseSerpApiEle
     StringBuilder sb = new StringBuilder();
     sb.append("class KnowledgeGraphAiOverviewItemSerpElementItem {\n");
 
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    asynchronousAiOverview: ").append(toIndentedString(asynchronousAiOverview)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
     sb.append("    references: ").append(toIndentedString(references)).append("\n");
@@ -203,10 +228,11 @@ public class KnowledgeGraphAiOverviewItemSerpElementItem  extends BaseSerpApiEle
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
+    
+    openapiFields.add("page");
     
     openapiFields.add("asynchronous_ai_overview");
     

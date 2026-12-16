@@ -83,6 +83,29 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public AnswerBoxSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)
   private List<String> text;
@@ -174,6 +197,7 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, answerBoxSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, answerBoxSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, answerBoxSerpElementItem.page) &&
         Objects.equals(this.text, answerBoxSerpElementItem.text) &&
         Objects.equals(this.links, answerBoxSerpElementItem.links) && 
         super.equals(o);
@@ -186,7 +210,7 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, text, links);
+  return Objects.hash(rankGroup, rankAbsolute, page, text, links);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -203,6 +227,7 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    text: ").append(toIndentedString(text)).append("\n");
     sb.append("    links: ").append(toIndentedString(links)).append("\n");
     sb.append("}");
@@ -228,7 +253,6 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -236,6 +260,8 @@ public class AnswerBoxSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("text");
     

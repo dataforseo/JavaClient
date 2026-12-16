@@ -18,23 +18,20 @@ import io.github.dataforseo.client.model.AppDataGoogleLocationsCountryResponseIn
 import io.github.dataforseo.client.model.AppDataGoogleLanguagesResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppSearchesTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppSearchesTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataGoogleAppSearchesTasksReadyResponseInfo;
+import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppSearchesTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppSearchesTaskGetHtmlResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppListTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppListTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataGoogleAppListTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppListTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppListTaskGetHtmlResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppInfoTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppInfoTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataGoogleAppInfoTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppInfoTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppInfoTaskGetHtmlResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppReviewsTaskGetHtmlResponseInfo;
 import io.github.dataforseo.client.model.AppDataGoogleAppListingsCategoriesResponseInfo;
@@ -45,19 +42,15 @@ import io.github.dataforseo.client.model.AppDataAppleLocationsResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleLanguagesResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppSearchesTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppSearchesTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataAppleAppSearchesTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppSearchesTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppInfoTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppInfoTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataAppleAppInfoTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppInfoTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppListTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppListTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataAppleAppListTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppListTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppReviewsTaskPostRequestInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppReviewsTaskPostResponseInfo;
-import io.github.dataforseo.client.model.AppDataAppleAppReviewsTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppReviewsTaskGetAdvancedResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppListingsCategoriesResponseInfo;
 import io.github.dataforseo.client.model.AppDataAppleAppListingsSearchLiveRequestInfo;
@@ -615,7 +608,7 @@ public class AppDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call googleAppSearchesTasksReadyCall(final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleAppReviewsTasksReadyCall(final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
        String[] localBasePaths = new String[] {  };
@@ -632,7 +625,7 @@ public class AppDataApi {
        Object localVarPostBody = null;
 
        // create path and map variables
-          String localVarPath = "/v3/app_data/google/app_searches/tasks_ready";
+          String localVarPath = "/v3/app_data/google/app_reviews/tasks_ready";
    
 
        List<Pair> localVarQueryParams = new ArrayList<Pair>();
@@ -661,28 +654,28 @@ public class AppDataApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleAppSearchesTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleAppReviewsTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
    
 
-       return googleAppSearchesTasksReadyCall(_callback);
+       return googleAppReviewsTasksReadyCall(_callback);
 
     }
 
-    public AppDataGoogleAppSearchesTasksReadyResponseInfo googleAppSearchesTasksReady() throws ApiException {
-       ApiResponse<AppDataGoogleAppSearchesTasksReadyResponseInfo> localVarResp = googleAppSearchesTasksReadyWithHttpInfo();
+    public AppDataGoogleAppReviewsTasksReadyResponseInfo googleAppReviewsTasksReady() throws ApiException {
+       ApiResponse<AppDataGoogleAppReviewsTasksReadyResponseInfo> localVarResp = googleAppReviewsTasksReadyWithHttpInfo();
        return localVarResp.getData();
     }
 
-    public ApiResponse<AppDataGoogleAppSearchesTasksReadyResponseInfo> googleAppSearchesTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = googleAppSearchesTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppSearchesTasksReadyResponseInfo>(){}.getType();
+    public ApiResponse<AppDataGoogleAppReviewsTasksReadyResponseInfo> googleAppReviewsTasksReadyWithHttpInfo() throws ApiException {
+       okhttp3.Call localVarCall = googleAppReviewsTasksReadyValidateBeforeCall(null);
+       Type localVarReturnType = new TypeToken<AppDataGoogleAppReviewsTasksReadyResponseInfo>(){}.getType();
        return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
-    public okhttp3.Call googleAppSearchesTasksReadyAsync(final ApiCallback<AppDataGoogleAppSearchesTasksReadyResponseInfo> _callback) throws ApiException {
+    public okhttp3.Call googleAppReviewsTasksReadyAsync(final ApiCallback<AppDataGoogleAppReviewsTasksReadyResponseInfo> _callback) throws ApiException {
 
-       okhttp3.Call localVarCall = googleAppSearchesTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppSearchesTasksReadyResponseInfo>(){}.getType();
+       okhttp3.Call localVarCall = googleAppReviewsTasksReadyValidateBeforeCall(_callback);
+       Type localVarReturnType = new TypeToken<AppDataGoogleAppReviewsTasksReadyResponseInfo>(){}.getType();
        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
        return localVarCall;
     }
@@ -985,78 +978,6 @@ public class AppDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call googleAppListTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/google/app_list/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleAppListTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return googleAppListTasksReadyCall(_callback);
-
-    }
-
-    public AppDataGoogleAppListTasksReadyResponseInfo googleAppListTasksReady() throws ApiException {
-       ApiResponse<AppDataGoogleAppListTasksReadyResponseInfo> localVarResp = googleAppListTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataGoogleAppListTasksReadyResponseInfo> googleAppListTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = googleAppListTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppListTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call googleAppListTasksReadyAsync(final ApiCallback<AppDataGoogleAppListTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = googleAppListTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppListTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call googleAppListTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -1283,78 +1204,6 @@ public class AppDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call googleAppInfoTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/google/app_info/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleAppInfoTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return googleAppInfoTasksReadyCall(_callback);
-
-    }
-
-    public AppDataGoogleAppInfoTasksReadyResponseInfo googleAppInfoTasksReady() throws ApiException {
-       ApiResponse<AppDataGoogleAppInfoTasksReadyResponseInfo> localVarResp = googleAppInfoTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataGoogleAppInfoTasksReadyResponseInfo> googleAppInfoTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = googleAppInfoTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppInfoTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call googleAppInfoTasksReadyAsync(final ApiCallback<AppDataGoogleAppInfoTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = googleAppInfoTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppInfoTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call googleAppInfoTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -1580,78 +1429,6 @@ public class AppDataApi {
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }
-
-    public okhttp3.Call googleAppReviewsTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/google/app_reviews/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleAppReviewsTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return googleAppReviewsTasksReadyCall(_callback);
-
-    }
-
-    public AppDataGoogleAppReviewsTasksReadyResponseInfo googleAppReviewsTasksReady() throws ApiException {
-       ApiResponse<AppDataGoogleAppReviewsTasksReadyResponseInfo> localVarResp = googleAppReviewsTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataGoogleAppReviewsTasksReadyResponseInfo> googleAppReviewsTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = googleAppReviewsTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppReviewsTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call googleAppReviewsTasksReadyAsync(final ApiCallback<AppDataGoogleAppReviewsTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = googleAppReviewsTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataGoogleAppReviewsTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
 
     public okhttp3.Call googleAppReviewsTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
@@ -2237,78 +2014,6 @@ public class AppDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call appleAppSearchesTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/apple/app_searches/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call appleAppSearchesTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return appleAppSearchesTasksReadyCall(_callback);
-
-    }
-
-    public AppDataAppleAppSearchesTasksReadyResponseInfo appleAppSearchesTasksReady() throws ApiException {
-       ApiResponse<AppDataAppleAppSearchesTasksReadyResponseInfo> localVarResp = appleAppSearchesTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataAppleAppSearchesTasksReadyResponseInfo> appleAppSearchesTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = appleAppSearchesTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppSearchesTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call appleAppSearchesTasksReadyAsync(final ApiCallback<AppDataAppleAppSearchesTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = appleAppSearchesTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppSearchesTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call appleAppSearchesTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -2456,78 +2161,6 @@ public class AppDataApi {
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }
-
-    public okhttp3.Call appleAppInfoTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/apple/app_info/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call appleAppInfoTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return appleAppInfoTasksReadyCall(_callback);
-
-    }
-
-    public AppDataAppleAppInfoTasksReadyResponseInfo appleAppInfoTasksReady() throws ApiException {
-       ApiResponse<AppDataAppleAppInfoTasksReadyResponseInfo> localVarResp = appleAppInfoTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataAppleAppInfoTasksReadyResponseInfo> appleAppInfoTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = appleAppInfoTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppInfoTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call appleAppInfoTasksReadyAsync(final ApiCallback<AppDataAppleAppInfoTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = appleAppInfoTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppInfoTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
 
     public okhttp3.Call appleAppInfoTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
@@ -2677,78 +2310,6 @@ public class AppDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call appleAppListTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/apple/app_list/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call appleAppListTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return appleAppListTasksReadyCall(_callback);
-
-    }
-
-    public AppDataAppleAppListTasksReadyResponseInfo appleAppListTasksReady() throws ApiException {
-       ApiResponse<AppDataAppleAppListTasksReadyResponseInfo> localVarResp = appleAppListTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataAppleAppListTasksReadyResponseInfo> appleAppListTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = appleAppListTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppListTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call appleAppListTasksReadyAsync(final ApiCallback<AppDataAppleAppListTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = appleAppListTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppListTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call appleAppListTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -2896,78 +2457,6 @@ public class AppDataApi {
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }
-
-    public okhttp3.Call appleAppReviewsTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/app_data/apple/app_reviews/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call appleAppReviewsTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return appleAppReviewsTasksReadyCall(_callback);
-
-    }
-
-    public AppDataAppleAppReviewsTasksReadyResponseInfo appleAppReviewsTasksReady() throws ApiException {
-       ApiResponse<AppDataAppleAppReviewsTasksReadyResponseInfo> localVarResp = appleAppReviewsTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<AppDataAppleAppReviewsTasksReadyResponseInfo> appleAppReviewsTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = appleAppReviewsTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppReviewsTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call appleAppReviewsTasksReadyAsync(final ApiCallback<AppDataAppleAppReviewsTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = appleAppReviewsTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<AppDataAppleAppReviewsTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
 
     public okhttp3.Call appleAppReviewsTaskGetAdvancedCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;

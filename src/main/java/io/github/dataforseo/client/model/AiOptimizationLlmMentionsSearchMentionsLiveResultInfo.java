@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsSearchMentionsLiveResultInfo  {
   }
 
   /**
-   * <em>total amount of results relevant the request</em>
+   * total amount of results relevant the request
    * @return totalCount
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsSearchMentionsLiveResultInfo  {
   }
 
   /**
-   * <em>token for subsequent requests</em><br>by specifying the unique <code>search_after_token</code> when setting a new task, you will get the subsequent results of the initial task;<br><code>search_after_token</code> values are unique for each subsequent task
+   * token for subsequent requestsby specifying the unique search_after_token when setting a new task, you will get the subsequent results of the initial task;search_after_token values are unique for each subsequent task
    * @return searchAfterToken
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class AiOptimizationLlmMentionsSearchMentionsLiveResultInfo  {
   }
 
   /**
-   * <em>the number of results returned in the <code>items</code> array</em>
+   * the number of results returned in the items array
    * @return itemsCount
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class AiOptimizationLlmMentionsSearchMentionsLiveResultInfo  {
   }
 
   /**
-   * <em>contains relevant mentions data</em>
+   * contains relevant mentions data
    * @return items
    */
   @javax.annotation.Nullable

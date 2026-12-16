@@ -83,6 +83,29 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public LocalServicesSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -220,6 +243,7 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, localServicesSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, localServicesSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, localServicesSerpElementItem.page) &&
         Objects.equals(this.title, localServicesSerpElementItem.title) &&
         Objects.equals(this.url, localServicesSerpElementItem.url) &&
         Objects.equals(this.domain, localServicesSerpElementItem.domain) &&
@@ -234,7 +258,7 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, url, domain, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, url, domain, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -251,6 +275,7 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    url: ").append(toIndentedString(url)).append("\n");
     sb.append("    domain: ").append(toIndentedString(domain)).append("\n");
@@ -278,7 +303,6 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -286,6 +310,8 @@ public class LocalServicesSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

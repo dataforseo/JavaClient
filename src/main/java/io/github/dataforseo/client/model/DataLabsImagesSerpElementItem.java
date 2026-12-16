@@ -109,9 +109,9 @@ public class DataLabsImagesSerpElementItem  extends BaseDataforseoLabsApiElement
   public static final String SERIALIZED_NAME_RELATED_IMAGE_SEARCHES = "related_image_searches";
   @Deprecated
   @SerializedName(SERIALIZED_NAME_RELATED_IMAGE_SEARCHES)
-  private RelatedImageSearchesElement relatedImageSearches;
+  private List<RelatedImageSearchesElement> relatedImageSearches;
 
-  public DataLabsImagesSerpElementItem relatedImageSearches(RelatedImageSearchesElement relatedImageSearches) {
+  public DataLabsImagesSerpElementItem relatedImageSearches(List<RelatedImageSearchesElement> relatedImageSearches) {
     this.relatedImageSearches = relatedImageSearches;
     return this;
   }
@@ -123,12 +123,12 @@ public class DataLabsImagesSerpElementItem  extends BaseDataforseoLabsApiElement
    */
   @javax.annotation.Nullable
   @Deprecated
-  public RelatedImageSearchesElement getRelatedImageSearches() {
+  public List<RelatedImageSearchesElement> getRelatedImageSearches() {
     return relatedImageSearches;
   }
 
   @Deprecated
-  public void setRelatedImageSearches(RelatedImageSearchesElement relatedImageSearches) {
+  public void setRelatedImageSearches(List<RelatedImageSearchesElement> relatedImageSearches) {
     this.relatedImageSearches = relatedImageSearches;
   }
 

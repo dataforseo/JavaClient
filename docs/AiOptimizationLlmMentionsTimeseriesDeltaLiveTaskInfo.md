@@ -5,4 +5,4 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-**result** | **List<AiOptimizationLlmMentionsTimeseriesDeltaLiveResultInfo>** | <em>array of results</em> |[optional]|
+**result** | **List<AiOptimizationLlmMentionsTimeseriesDeltaLiveResultInfo>** | array of results |[optional]|

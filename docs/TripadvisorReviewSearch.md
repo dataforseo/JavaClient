@@ -21,4 +21,4 @@
 **reviewImages** | **List<ImageUrlInfo>** | <em>contains URLs of the images used in the review</em> |[optional]|
 **userProfile** | **BusinessDataUserProfileInfo** | <em>information from the reviewer's profile</em> |[optional]|
 **responses** | **List<ReviewResponseItemInfo>** | <em>contains information about the owner's response</em> |[optional]|
-**reviewHighlights** | **Object** | <em>review highlights</em><br>contains highlighted review criteria and assessments |[optional]|
+**reviewHighlights** | **List<ReviewHighlights>** | <em>review highlights</em><br>contains highlighted review criteria and assessments |[optional]|

@@ -47,7 +47,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source description</em>
+   * source description
    * @return snippet
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source name</em>
+   * source name
    * @return sourceName
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source thumbnail</em>
+   * source thumbnail
    * @return thumbnail
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class Sources  {
   }
 
   /**
-   * <em>content of the element in markdown format</em><br>content of the result formatted in the <a href='https://en.wikipedia.org/wiki/Markdown' target='_blank'>markdown markup language</a>
+   * content of the element in markdown formatcontent of the result formatted in the markdown markup language
    * @return markdown
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class Sources  {
   }
 
   /**
-   * <em>rank in the results</em>
+   * rank in the results
    * @return rank
    */
   @javax.annotation.Nullable
@@ -162,7 +162,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source title</em>
+   * source title
    * @return title
    */
   @javax.annotation.Nullable
@@ -185,7 +185,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source domain</em>
+   * source domain
    * @return domain
    */
   @javax.annotation.Nullable
@@ -208,7 +208,7 @@ public class Sources  {
   }
 
   /**
-   * <em>source URL</em>
+   * source URL
    * @return url
    */
   @javax.annotation.Nullable
@@ -231,7 +231,7 @@ public class Sources  {
   }
 
   /**
-   * <em>date and time when the result was published</em><br>in the format: “year-month-date:minutes:UTC_difference_hours:UTC_difference_minutes”<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
+   * date and time when the result was publishedin the format: “year-month-date:minutes:UTC_difference_hours:UTC_difference_minutes”example:2019-11-15 12:57:46 +00:00
    * @return publicationDate
    */
   @javax.annotation.Nullable

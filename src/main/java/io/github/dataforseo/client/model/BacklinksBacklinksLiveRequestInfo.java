@@ -93,7 +93,7 @@ public class BacklinksBacklinksLiveRequestInfo  {
   }
 
   /**
-   * <em>detailed results grouping type</em><br>optional field<br>use this object to get a specific number of backlinks per <code>field</code><br>if you use <code>custom_mode</code>, then <code>mode</code> will be ignored<br>example:<br><code>'custom_mode': {'field': 'domain', 'value': 100}</code>
+   * <em>detailed results grouping type</em><br>optional field<br>use this object to get a specific number of backlinks per <code>field</code><br>if you use <code>custom_mode</code>, then <code>mode</code> will be ignored<br>example:<br><code>'custom_mode': {'field': 'domain_from', 'value': 100}</code>
    * @return customMode
    */
   @javax.annotation.Nullable

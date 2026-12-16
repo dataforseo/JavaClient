@@ -5,4 +5,4 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-**result** | **List<AiOptimizationLlmMentionsTopMentionedBrandCategoriesLiveResultInfo>** | <em>array of results</em> |[optional]|
+**result** | **List<AiOptimizationLlmMentionsTopMentionedBrandCategoriesLiveResultInfo>** | array of results |[optional]|

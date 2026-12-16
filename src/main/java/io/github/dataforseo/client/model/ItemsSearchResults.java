@@ -47,7 +47,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>result description</em>
+   * result description
    * @return description
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>breadcrumb</em>
+   * breadcrumb
    * @return breadcrumb
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>rank in the results</em>
+   * rank in the results
    * @return rank
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>source title</em>
+   * source title
    * @return title
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>source domain</em>
+   * source domain
    * @return domain
    */
   @javax.annotation.Nullable
@@ -162,7 +162,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>source URL</em>
+   * source URL
    * @return url
    */
   @javax.annotation.Nullable
@@ -185,7 +185,7 @@ public class ItemsSearchResults  {
   }
 
   /**
-   * <em>date and time when the result was published</em><br>in the format: “year-month-date:minutes:UTC_difference_hours:UTC_difference_minutes”<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
+   * date and time when the result was publishedin the format: “year-month-date:minutes:UTC_difference_hours:UTC_difference_minutes”example:2019-11-15 12:57:46 +00:00
    * @return publicationDate
    */
   @javax.annotation.Nullable

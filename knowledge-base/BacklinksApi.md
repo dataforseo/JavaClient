@@ -248,8 +248,8 @@ basicAuth.setPassword("PASSWORD");
 BacklinksApi apiInstance = new BacklinksApi(defaultClient);
 BacklinksHistoryLiveRequestInfo model = new BacklinksHistoryLiveRequestInfo()
     .target("cnn.com")
-    .dateFrom("2026-08-22")
-    .dateTo("2026-10-22");
+    .dateFrom("2026-09-16")
+    .dateTo("2026-11-16");
 BacklinksHistoryLiveResponseInfo response = apiInstance.historyLive(List.of(model));
 ```
 

@@ -36,7 +36,6 @@ import io.github.dataforseo.client.model.KeywordsDataGoogleAdsKeywordsForKeyword
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsKeywordsForKeywordsLiveResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsTaskPostRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsTaskPostResponseInfo;
-import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsTaskGetResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsLiveRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataGoogleAdsAdTrafficByKeywordsLiveResponseInfo;
@@ -64,7 +63,7 @@ import io.github.dataforseo.client.model.KeywordsDataBingLocationsResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingLanguagesResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeTaskPostRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeTaskPostResponseInfo;
-import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeTasksReadyResponseInfo;
+import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeTaskGetResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeLiveRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingSearchVolumeLiveResponseInfo;
@@ -78,20 +77,17 @@ import io.github.dataforseo.client.model.KeywordsDataBingAudienceEstimationLiveR
 import io.github.dataforseo.client.model.KeywordsDataBingAudienceEstimationLiveResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteTaskPostRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteTaskPostResponseInfo;
-import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteTaskGetResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteLiveRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForSiteLiveResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsTaskPostRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsTaskPostResponseInfo;
-import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsTaskGetResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsLiveRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordsForKeywordsLiveResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceLocationsAndLanguagesResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceTaskPostRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceTaskPostResponseInfo;
-import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceTaskGetResponseInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceLiveRequestInfo;
 import io.github.dataforseo.client.model.KeywordsDataBingKeywordPerformanceLiveResponseInfo;
@@ -1532,78 +1528,6 @@ public class KeywordsDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call googleAdsAdTrafficByKeywordsTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/keywords_data/google_ads/ad_traffic_by_keywords/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleAdsAdTrafficByKeywordsTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return googleAdsAdTrafficByKeywordsTasksReadyCall(_callback);
-
-    }
-
-    public KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo googleAdsAdTrafficByKeywordsTasksReady() throws ApiException {
-       ApiResponse<KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo> localVarResp = googleAdsAdTrafficByKeywordsTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo> googleAdsAdTrafficByKeywordsTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = googleAdsAdTrafficByKeywordsTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call googleAdsAdTrafficByKeywordsTasksReadyAsync(final ApiCallback<KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = googleAdsAdTrafficByKeywordsTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<KeywordsDataGoogleAdsAdTrafficByKeywordsTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call googleAdsAdTrafficByKeywordsTaskGetCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -2980,7 +2904,7 @@ public class KeywordsDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call bingSearchVolumeTasksReadyCall(final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call bingKeywordPerformanceTasksReadyCall(final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
        String[] localBasePaths = new String[] {  };
@@ -2997,7 +2921,7 @@ public class KeywordsDataApi {
        Object localVarPostBody = null;
 
        // create path and map variables
-          String localVarPath = "/v3/keywords_data/bing/search_volume/tasks_ready";
+          String localVarPath = "/v3/keywords_data/bing/keyword_performance/tasks_ready";
    
 
        List<Pair> localVarQueryParams = new ArrayList<Pair>();
@@ -3026,28 +2950,28 @@ public class KeywordsDataApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call bingSearchVolumeTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call bingKeywordPerformanceTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
    
 
-       return bingSearchVolumeTasksReadyCall(_callback);
+       return bingKeywordPerformanceTasksReadyCall(_callback);
 
     }
 
-    public KeywordsDataBingSearchVolumeTasksReadyResponseInfo bingSearchVolumeTasksReady() throws ApiException {
-       ApiResponse<KeywordsDataBingSearchVolumeTasksReadyResponseInfo> localVarResp = bingSearchVolumeTasksReadyWithHttpInfo();
+    public KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo bingKeywordPerformanceTasksReady() throws ApiException {
+       ApiResponse<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> localVarResp = bingKeywordPerformanceTasksReadyWithHttpInfo();
        return localVarResp.getData();
     }
 
-    public ApiResponse<KeywordsDataBingSearchVolumeTasksReadyResponseInfo> bingSearchVolumeTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = bingSearchVolumeTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingSearchVolumeTasksReadyResponseInfo>(){}.getType();
+    public ApiResponse<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> bingKeywordPerformanceTasksReadyWithHttpInfo() throws ApiException {
+       okhttp3.Call localVarCall = bingKeywordPerformanceTasksReadyValidateBeforeCall(null);
+       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo>(){}.getType();
        return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
-    public okhttp3.Call bingSearchVolumeTasksReadyAsync(final ApiCallback<KeywordsDataBingSearchVolumeTasksReadyResponseInfo> _callback) throws ApiException {
+    public okhttp3.Call bingKeywordPerformanceTasksReadyAsync(final ApiCallback<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> _callback) throws ApiException {
 
-       okhttp3.Call localVarCall = bingSearchVolumeTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingSearchVolumeTasksReadyResponseInfo>(){}.getType();
+       okhttp3.Call localVarCall = bingKeywordPerformanceTasksReadyValidateBeforeCall(_callback);
+       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo>(){}.getType();
        localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
        return localVarCall;
     }
@@ -3704,78 +3628,6 @@ public class KeywordsDataApi {
             return localVarCall;
         }
 
-    public okhttp3.Call bingKeywordsForSiteTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/keywords_data/bing/keywords_for_site/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call bingKeywordsForSiteTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return bingKeywordsForSiteTasksReadyCall(_callback);
-
-    }
-
-    public KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo bingKeywordsForSiteTasksReady() throws ApiException {
-       ApiResponse<KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo> localVarResp = bingKeywordsForSiteTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo> bingKeywordsForSiteTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = bingKeywordsForSiteTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call bingKeywordsForSiteTasksReadyAsync(final ApiCallback<KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = bingKeywordsForSiteTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordsForSiteTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
-
     public okhttp3.Call bingKeywordsForSiteTaskGetCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
        // Operation Servers
@@ -3993,78 +3845,6 @@ public class KeywordsDataApi {
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }
-
-    public okhttp3.Call bingKeywordsForKeywordsTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/keywords_data/bing/keywords_for_keywords/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call bingKeywordsForKeywordsTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return bingKeywordsForKeywordsTasksReadyCall(_callback);
-
-    }
-
-    public KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo bingKeywordsForKeywordsTasksReady() throws ApiException {
-       ApiResponse<KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo> localVarResp = bingKeywordsForKeywordsTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo> bingKeywordsForKeywordsTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = bingKeywordsForKeywordsTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call bingKeywordsForKeywordsTasksReadyAsync(final ApiCallback<KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = bingKeywordsForKeywordsTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordsForKeywordsTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
 
     public okhttp3.Call bingKeywordsForKeywordsTaskGetCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;
@@ -4355,78 +4135,6 @@ public class KeywordsDataApi {
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }
-
-    public okhttp3.Call bingKeywordPerformanceTasksReadyCall(final ApiCallback _callback) throws ApiException {
-       String basePath = null;
-       // Operation Servers
-       String[] localBasePaths = new String[] {  };
-
-       // Determine Base Path to Use
-       if (localCustomBaseUrl != null){
-           basePath = localCustomBaseUrl;
-       } else if ( localBasePaths.length > 0 ) {
-           basePath = localBasePaths[localHostIndex];
-       } else {
-           basePath = null;
-       }
-
-       Object localVarPostBody = null;
-
-       // create path and map variables
-          String localVarPath = "/v3/keywords_data/bing/keyword_performance/tasks_ready";
-   
-
-       List<Pair> localVarQueryParams = new ArrayList<Pair>();
-       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
-       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
-       Map<String, String> localVarCookieParams = new HashMap<String, String>();
-       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
-
-       final String[] localVarAccepts = {
-           "application/json"
-       };
-       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
-       if (localVarAccept != null) {
-           localVarHeaderParams.put("Accept", localVarAccept);
-       }
-
-       final String[] localVarContentTypes = {
-       };
-       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
-       if (localVarContentType != null) {
-           localVarHeaderParams.put("Content-Type", localVarContentType);
-       }
-
-       String[] localVarAuthNames = new String[] { "basicAuth" };
-       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
-    }
-
-    @SuppressWarnings("rawtypes")
-    private okhttp3.Call bingKeywordPerformanceTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
-   
-
-       return bingKeywordPerformanceTasksReadyCall(_callback);
-
-    }
-
-    public KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo bingKeywordPerformanceTasksReady() throws ApiException {
-       ApiResponse<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> localVarResp = bingKeywordPerformanceTasksReadyWithHttpInfo();
-       return localVarResp.getData();
-    }
-
-    public ApiResponse<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> bingKeywordPerformanceTasksReadyWithHttpInfo() throws ApiException {
-       okhttp3.Call localVarCall = bingKeywordPerformanceTasksReadyValidateBeforeCall(null);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo>(){}.getType();
-       return localVarApiClient.execute(localVarCall, localVarReturnType);
-    }
-
-    public okhttp3.Call bingKeywordPerformanceTasksReadyAsync(final ApiCallback<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo> _callback) throws ApiException {
-
-       okhttp3.Call localVarCall = bingKeywordPerformanceTasksReadyValidateBeforeCall(_callback);
-       Type localVarReturnType = new TypeToken<KeywordsDataBingKeywordPerformanceTasksReadyResponseInfo>(){}.getType();
-       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
-       return localVarCall;
-    }
 
     public okhttp3.Call bingKeywordPerformanceTaskGetCall(String id, final ApiCallback _callback) throws ApiException {
        String basePath = null;

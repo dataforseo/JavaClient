@@ -152,6 +152,29 @@ public class SerpGoogleAiModeTaskPostRequestInfo  {
   }
 
 
+  public static final String SERIALIZED_NAME_EXPAND_CITATIONS = "expand_citations";
+  @SerializedName(SERIALIZED_NAME_EXPAND_CITATIONS)
+  private Boolean expandCitations;
+
+  public SerpGoogleAiModeTaskPostRequestInfo expandCitations(Boolean expandCitations) {
+    this.expandCitations = expandCitations;
+    return this;
+  }
+
+  /**
+   * <em>return expanded citation bar in HTML results</em><br>optional field<br>when enabled, the endpoint will return HTML data from the expanded citation bar;<br>default value: <code>false</code>
+   * @return expandCitations
+   */
+  @javax.annotation.Nullable
+  public Boolean getExpandCitations() {
+    return expandCitations;
+  }
+
+  public void setExpandCitations(Boolean expandCitations) {
+    this.expandCitations = expandCitations;
+  }
+
+
   public static final String SERIALIZED_NAME_PINGBACK_URL = "pingback_url";
   @SerializedName(SERIALIZED_NAME_PINGBACK_URL)
   private String pingbackUrl;
@@ -476,6 +499,7 @@ public class SerpGoogleAiModeTaskPostRequestInfo  {
         Objects.equals(this.languageCode, serpGoogleAiModeTaskPostRequestInfo.languageCode) &&
         Objects.equals(this.priority, serpGoogleAiModeTaskPostRequestInfo.priority) &&
         Objects.equals(this.device, serpGoogleAiModeTaskPostRequestInfo.device) &&
+        Objects.equals(this.expandCitations, serpGoogleAiModeTaskPostRequestInfo.expandCitations) &&
         Objects.equals(this.pingbackUrl, serpGoogleAiModeTaskPostRequestInfo.pingbackUrl) &&
         Objects.equals(this.postbackUrl, serpGoogleAiModeTaskPostRequestInfo.postbackUrl) &&
         Objects.equals(this.postbackData, serpGoogleAiModeTaskPostRequestInfo.postbackData) &&
@@ -497,7 +521,7 @@ public class SerpGoogleAiModeTaskPostRequestInfo  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(keyword, locationCode, languageCode, priority, device, pingbackUrl, postbackUrl, postbackData, locationName, languageName, os, tag, calculateRectangles, browserScreenWidth, browserScreenHeight, browserScreenResolutionRatio, locationCoordinate);
+  return Objects.hash(keyword, locationCode, languageCode, priority, device, expandCitations, pingbackUrl, postbackUrl, postbackData, locationName, languageName, os, tag, calculateRectangles, browserScreenWidth, browserScreenHeight, browserScreenResolutionRatio, locationCoordinate);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -517,6 +541,7 @@ public class SerpGoogleAiModeTaskPostRequestInfo  {
     sb.append("    languageCode: ").append(toIndentedString(languageCode)).append("\n");
     sb.append("    priority: ").append(toIndentedString(priority)).append("\n");
     sb.append("    device: ").append(toIndentedString(device)).append("\n");
+    sb.append("    expandCitations: ").append(toIndentedString(expandCitations)).append("\n");
     sb.append("    pingbackUrl: ").append(toIndentedString(pingbackUrl)).append("\n");
     sb.append("    postbackUrl: ").append(toIndentedString(postbackUrl)).append("\n");
     sb.append("    postbackData: ").append(toIndentedString(postbackData)).append("\n");
@@ -561,6 +586,8 @@ public class SerpGoogleAiModeTaskPostRequestInfo  {
     openapiFields.add("priority");
     
     openapiFields.add("device");
+    
+    openapiFields.add("expand_citations");
     
     openapiFields.add("pingback_url");
     

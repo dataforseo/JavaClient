@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTimeseriesDeltaLiveItem  {
   }
 
   /**
-   * <em>date timestamp</em><br> date format: <code>'yyyy-mm-dd'</code>
+   * date timestamp date format: 'yyyy-mm-dd'
    * @return date
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTimeseriesDeltaLiveItem  {
   }
 
   /**
-   * <em>LLM mentions count delta</em><br>the difference in <code>mentions</code> between the current timestamp and the previous one
+   * LLM mentions count deltathe difference in mentions between the current timestamp and the previous one
    * @return deltaMentions
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsTimeseriesDeltaLiveItem  {
   }
 
   /**
-   * <em>LLM mentions count delta</em><br>the difference in <code>ai_search_volume</code> values between the current timestamp and the previous one<br>learn more about this metric <a href='https://dataforseo.com/help-center/how-ai-search-volume-metrics-work-in-the-llm-mentions-timeseries-endpoints' rel='noopener noreferrer' target='_blank'>here</a>
+   * LLM mentions count deltathe difference in ai_search_volume values between the current timestamp and the previous onelearn more about this metric here
    * @return deltaAiSearchVolume
    */
   @javax.annotation.Nullable

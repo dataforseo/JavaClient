@@ -93,7 +93,7 @@ public class DataforseoLabsKnowledgeGraphRowItemElementItem  extends BaseDatafor
   }
 
   /**
-   * <em>description content</em>
+   * <em>text or description of the element in SERP</em>
    * @return text
    */
   @javax.annotation.Nullable

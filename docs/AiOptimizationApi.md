@@ -2913,7 +2913,10 @@ public class Example {
                 .keyword("bmw")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .platform("google")
         .filters(List.of(
@@ -3008,7 +3011,10 @@ public class Example {
                 .keyword("bmw")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -3208,7 +3214,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .linksScope("sources")
         .initialDatasetFilters(List.of(
@@ -3303,7 +3312,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .linksScope("sources")
         .initialDatasetFilters(List.of(
@@ -3398,7 +3410,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -3492,7 +3507,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -3583,7 +3601,10 @@ public class Example {
                 .keyword("bmw")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -3676,7 +3697,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .linksScope("sources")
         .initialDatasetFilters(List.of(
@@ -3771,7 +3795,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .linksScope("sources")
         .initialDatasetFilters(List.of(
@@ -3866,7 +3893,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -3960,7 +3990,10 @@ public class Example {
                 .matchType("partial_match")
                 .searchScope(List.of(
                     "question"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .initialDatasetFilters(List.of(
             List.of(
@@ -4051,7 +4084,10 @@ public class Example {
                 .keyword("bmw")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ));
     AiOptimizationLlmMentionsHistoricalLiveResponseInfo response = apiInstance.llmMentionsHistoricalLive(List.of(model));
     System.out.println(result);
@@ -4132,11 +4168,14 @@ public class Example {
                 .keyword("bmw")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .platform("google")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22")
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16")
         .groupRange("month");
     AiOptimizationLlmMentionsTimeseriesDeltaLiveResponseInfo response = apiInstance.llmMentionsTimeseriesDeltaLive(List.of(model));
     System.out.println(result);
@@ -4217,11 +4256,14 @@ public class Example {
                 .keyword("serp")
                 .searchScope(List.of(
                     "answer"
-                ))
+                )),
+            new AiOptimizationLLmMentionsUrlElement()
+                .url("https://example.com/2022/")
+                .searchFilter("exclude")
         ))
         .platform("google")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22")
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16")
         .groupRange("month");
     AiOptimizationLlmMentionsTimeseriesNewLostLiveResponseInfo response = apiInstance.llmMentionsTimeseriesNewLostLive(List.of(model));
     System.out.println(result);

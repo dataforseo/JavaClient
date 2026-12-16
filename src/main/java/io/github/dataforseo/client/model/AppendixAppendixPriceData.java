@@ -60,6 +60,29 @@ public class AppendixAppendixPriceData  {
   }
 
 
+  public static final String SERIALIZED_NAME_GOTO_URL_CONVERTER = "goto_url_converter";
+  @SerializedName(SERIALIZED_NAME_GOTO_URL_CONVERTER)
+  private AppendixTaskKeywordsDataPriceDataInfo gotoUrlConverter;
+
+  public AppendixAppendixPriceData gotoUrlConverter(AppendixTaskKeywordsDataPriceDataInfo gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+    return this;
+  }
+
+  /**
+   * 
+   * @return gotoUrlConverter
+   */
+  @javax.annotation.Nullable
+  public AppendixTaskKeywordsDataPriceDataInfo getGotoUrlConverter() {
+    return gotoUrlConverter;
+  }
+
+  public void setGotoUrlConverter(AppendixTaskKeywordsDataPriceDataInfo gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+  }
+
+
   public static final String SERIALIZED_NAME_USER_DATA = "user_data";
   @SerializedName(SERIALIZED_NAME_USER_DATA)
   private AppendixTaskKeywordsDataPriceDataInfo userData;
@@ -127,6 +150,7 @@ public class AppendixAppendixPriceData  {
     return
 
         Objects.equals(this.errors, appendixAppendixPriceData.errors) &&
+        Objects.equals(this.gotoUrlConverter, appendixAppendixPriceData.gotoUrlConverter) &&
         Objects.equals(this.userData, appendixAppendixPriceData.userData);  
     
   }
@@ -137,7 +161,7 @@ public class AppendixAppendixPriceData  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(errors, userData);
+  return Objects.hash(errors, gotoUrlConverter, userData);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -153,6 +177,7 @@ public class AppendixAppendixPriceData  {
     sb.append("class AppendixAppendixPriceData {\n");
 
     sb.append("    errors: ").append(toIndentedString(errors)).append("\n");
+    sb.append("    gotoUrlConverter: ").append(toIndentedString(gotoUrlConverter)).append("\n");
     sb.append("    userData: ").append(toIndentedString(userData)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -178,6 +203,8 @@ public class AppendixAppendixPriceData  {
     openapiFields = new HashSet<String>();
     
     openapiFields.add("errors");
+    
+    openapiFields.add("goto_url_converter");
     
     openapiFields.add("user_data");
     

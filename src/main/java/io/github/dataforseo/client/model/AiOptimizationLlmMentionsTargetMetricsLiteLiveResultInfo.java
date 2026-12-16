@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTargetMetricsLiteLiveResultInfo  {
   }
 
   /**
-   * <em>total amount of results relevant the request</em>
+   * total amount of results relevant the request
    * @return totalCount
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTargetMetricsLiteLiveResultInfo  {
   }
 
   /**
-   * <em>the number of mentions objects that are omitted in the <code>items</code> array</em>
+   * the number of mentions objects that are omitted in the items array
    * @return offset
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsTargetMetricsLiteLiveResultInfo  {
   }
 
   /**
-   * <em>the number of results returned in the <code>items</code> array</em>
+   * the number of results returned in the items array
    * @return itemsCount
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class AiOptimizationLlmMentionsTargetMetricsLiteLiveResultInfo  {
   }
 
   /**
-   * <em>aggregated mentions metrics</em><br>in this case, always returns <code>null</code>
+   * aggregated mentions metricsin this case, always returns null
    * @return aggregatedMetrics
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class AiOptimizationLlmMentionsTargetMetricsLiteLiveResultInfo  {
   }
 
   /**
-   * <em>array of aggregated mentions metrics</em><br>contains objects with aggregated mention metrics for the specified target
+   * array of aggregated mentions metricscontains objects with aggregated mention metrics for the specified target
    * @return items
    */
   @javax.annotation.Nullable

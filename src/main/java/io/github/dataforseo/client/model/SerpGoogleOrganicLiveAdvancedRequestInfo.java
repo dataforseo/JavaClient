@@ -162,7 +162,7 @@ public class SerpGoogleOrganicLiveAdvancedRequestInfo  {
   }
 
   /**
-   * <em>resolve poisoned SERP results</em><br>optional field<br>set to `true` to detect and resolve poisoned SERPs;<br>restored organic results are marked with the `from_web` value in the `checks` array;<br>default value: `false`;<br><strong>Note:</strong> if set to `true`, the cost of the task is increased by the price of one SERP page;<br>the cost can be calculated on the <a href='https://dataforseo.com/pricing/serp/google-organic-serp-api' target='_blank' rel='noopener'>Pricing</a> page;<br><strong>Note#2:</strong> this parameter cannot be used together with `udm=web` or `udm=14` in the `url` or `search_param` fields
+   * <em>resolve poisoned SERP results</em><br>optional field<br>set to `true` to detect and resolve poisoned SERPs;<br>restored organic results are marked with the `from_web` value in the `checks` array;<br>default value: `false`;<br><strong>Note:</strong> if set to `true`, the cost of the task is increased by the price of one SERP page;<br>the cost can be calculated on the <a href='https://dataforseo.com/pricing/serp/google-organic-serp-api' target='_blank' rel='noopener'>Pricing</a> page;<br><strong>Note#2:</strong> this parameter cannot be used together with `udm=web` or `udm=14` in the `url` or `search_param` fields;<br><strong>Note#3:</strong> starting December 21, 2026, this parameter will be set to `true` by default
    * @return resolvePoisonedResults
    */
   @javax.annotation.Nullable

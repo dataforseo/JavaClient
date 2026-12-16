@@ -83,6 +83,29 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public KnowledgeGraphHotelsBookingItemSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -243,6 +266,7 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
 
         Objects.equals(this.rankGroup, knowledgeGraphHotelsBookingItemSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, knowledgeGraphHotelsBookingItemSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, knowledgeGraphHotelsBookingItemSerpElementItem.page) &&
         Objects.equals(this.title, knowledgeGraphHotelsBookingItemSerpElementItem.title) &&
         Objects.equals(this.dateFrom, knowledgeGraphHotelsBookingItemSerpElementItem.dateFrom) &&
         Objects.equals(this.dateTo, knowledgeGraphHotelsBookingItemSerpElementItem.dateTo) &&
@@ -258,7 +282,7 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, dateFrom, dateTo, dataAttrid, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, dateFrom, dateTo, dataAttrid, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -275,6 +299,7 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    dateFrom: ").append(toIndentedString(dateFrom)).append("\n");
     sb.append("    dateTo: ").append(toIndentedString(dateTo)).append("\n");
@@ -303,7 +328,6 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -311,6 +335,8 @@ public class KnowledgeGraphHotelsBookingItemSerpElementItem  extends BaseSerpApi
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

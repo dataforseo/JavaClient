@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTopMentionedDomainsLiteLiveItem  {
   }
 
   /**
-   * <em>domain name</em><br>domain of aggregated metrics
+   * domain namedomain of aggregated metrics
    * @return domain
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTopMentionedDomainsLiteLiveItem  {
   }
 
   /**
-   * <em>location identifier</em><br>location of aggregated metrics
+   * location identifierlocation of aggregated metrics
    * @return location
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsTopMentionedDomainsLiteLiveItem  {
   }
 
   /**
-   * <em>language identifier</em><br>language of aggregated metrics
+   * language identifierlanguage of aggregated metrics
    * @return language
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class AiOptimizationLlmMentionsTopMentionedDomainsLiteLiveItem  {
   }
 
   /**
-   * <em>LLM platform identifiers</em><br>LLM platform of aggregated metrics
+   * LLM platform identifiersLLM platform of aggregated metrics
    * @return platform
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class AiOptimizationLlmMentionsTopMentionedDomainsLiteLiveItem  {
   }
 
   /**
-   * <em>LLM metrics</em><br>metrics aggregated by specific parameters and respective identifiers
+   * LLM metricsmetrics aggregated by specific parameters and respective identifiers
    * @return metrics
    */
   @javax.annotation.Nullable

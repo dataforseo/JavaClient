@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTimeseriesDeltaLiveResultInfo  {
   }
 
   /**
-   * <em>the number of results returned in the <code>items</code> array</em>
+   * the number of results returned in the items array
    * @return itemsCount
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTimeseriesDeltaLiveResultInfo  {
   }
 
   /**
-   * <em>contains relevant LLM mentions timeseries data</em>
+   * contains relevant LLM mentions timeseries data
    * @return items
    */
   @javax.annotation.Nullable

@@ -88,8 +88,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     BusinessDataApi apiInstance = new BusinessDataApi(defaultClient);
     BusinessDataIdListRequestInfo model = new BusinessDataIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:25:20 +00:00")
-        .datetimeTo("2026-11-21 16:25:20 +00:00")
+        .datetimeFrom("2026-12-13 08:49:39 +00:00")
+        .datetimeTo("2026-12-15 08:49:39 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")
@@ -1383,8 +1383,8 @@ public class Example {
         .languageCode("en")
         .locationName("New York,New York,United States")
         .keyword("cheap hotel")
-        .checkIn("2026-12-22")
-        .checkOut("2026-12-23")
+        .checkIn("2027-01-16")
+        .checkOut("2027-01-17")
         .currency("USD")
         .adults(2)
         .children(List.of(
@@ -1603,8 +1603,8 @@ public class Example {
         .languageCode("en")
         .locationName("New York,New York,United States")
         .keyword("cheap hotel")
-        .checkIn("2026-12-22")
-        .checkOut("2026-12-23")
+        .checkIn("2027-01-16")
+        .checkOut("2027-01-17")
         .currency("USD")
         .adults(2)
         .children(List.of(

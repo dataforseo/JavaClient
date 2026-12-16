@@ -108,9 +108,9 @@ public class BusinessDataBusinessListingsCategoriesAggregationLiveResultInfo  {
 
   public static final String SERIALIZED_NAME_OFFSET_TOKEN = "offset_token";
   @SerializedName(SERIALIZED_NAME_OFFSET_TOKEN)
-  private Object offsetToken;
+  private String offsetToken;
 
-  public BusinessDataBusinessListingsCategoriesAggregationLiveResultInfo offsetToken(Object offsetToken) {
+  public BusinessDataBusinessListingsCategoriesAggregationLiveResultInfo offsetToken(String offsetToken) {
     this.offsetToken = offsetToken;
     return this;
   }
@@ -120,11 +120,11 @@ public class BusinessDataBusinessListingsCategoriesAggregationLiveResultInfo  {
    * @return offsetToken
    */
   @javax.annotation.Nullable
-  public Object getOffsetToken() {
+  public String getOffsetToken() {
     return offsetToken;
   }
 
-  public void setOffsetToken(Object offsetToken) {
+  public void setOffsetToken(String offsetToken) {
     this.offsetToken = offsetToken;
   }
 

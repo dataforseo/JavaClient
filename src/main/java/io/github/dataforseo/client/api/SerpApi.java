@@ -33,6 +33,18 @@ import io.github.dataforseo.client.model.SerpGoogleOrganicLiveAdvancedRequestInf
 import io.github.dataforseo.client.model.SerpGoogleOrganicLiveAdvancedResponseInfo;
 import io.github.dataforseo.client.model.SerpGoogleOrganicLiveHtmlRequestInfo;
 import io.github.dataforseo.client.model.SerpGoogleOrganicLiveHtmlResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTaskPostRequestInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTaskPostResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTasksReadyResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTaskGetAdvancedResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTaskGetRegularResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeTaskGetHtmlResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveAdvancedRequestInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveAdvancedResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveRegularRequestInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveRegularResponseInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveHtmlRequestInfo;
+import io.github.dataforseo.client.model.SerpGoogleWebModeLiveHtmlResponseInfo;
 import io.github.dataforseo.client.model.SerpGoogleAiModeLanguagesResponseInfo;
 import io.github.dataforseo.client.model.SerpGoogleAiModeTaskPostRequestInfo;
 import io.github.dataforseo.client.model.SerpGoogleAiModeTaskPostResponseInfo;
@@ -1560,6 +1572,630 @@ public class SerpApi {
  
             okhttp3.Call localVarCall = googleOrganicLiveHtmlValidateBeforeCall(payload, _callback);
             Type localVarReturnType = new TypeToken<SerpGoogleOrganicLiveHtmlResponseInfo>(){}.getType();
+            localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+            return localVarCall;
+        }
+
+    public okhttp3.Call googleWebModeTaskPostCall(List<SerpGoogleWebModeTaskPostRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+           String basePath = null;
+           // Operation Servers
+           String[] localBasePaths = new String[] {  };
+
+           // Determine Base Path to Use
+           if (localCustomBaseUrl != null){
+               basePath = localCustomBaseUrl;
+           } else if ( localBasePaths.length > 0 ) {
+               basePath = localBasePaths[localHostIndex];
+           } else {
+               basePath = null;
+           }
+
+           Object localVarPostBody = payload;
+
+           // create path and map variables
+           String localVarPath = "/v3/serp/google/web_mode/task_post";
+
+           List<Pair> localVarQueryParams = new ArrayList<Pair>();
+           List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+           Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+           Map<String, String> localVarCookieParams = new HashMap<String, String>();
+           Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+           final String[] localVarAccepts = {
+               "application/json"
+           };
+           final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+           if (localVarAccept != null) {
+               localVarHeaderParams.put("Accept", localVarAccept);
+           }
+
+           final String[] localVarContentTypes = {
+               "application/json"
+           };
+           final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+           if (localVarContentType != null) {
+               localVarHeaderParams.put("Content-Type", localVarContentType);
+           }
+
+           String[] localVarAuthNames = new String[] { "basicAuth" };
+           return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+       }
+
+        @SuppressWarnings("rawtypes")
+        private okhttp3.Call googleWebModeTaskPostValidateBeforeCall(List<SerpGoogleWebModeTaskPostRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+            return googleWebModeTaskPostCall(payload, _callback);
+ 
+        }
+ 
+        public SerpGoogleWebModeTaskPostResponseInfo googleWebModeTaskPost(List<SerpGoogleWebModeTaskPostRequestInfo> payload) throws ApiException {
+            ApiResponse<SerpGoogleWebModeTaskPostResponseInfo> localVarResp = googleWebModeTaskPostWithHttpInfo(payload);
+            return localVarResp.getData();
+        }
+ 
+        public ApiResponse<SerpGoogleWebModeTaskPostResponseInfo> googleWebModeTaskPostWithHttpInfo(List<SerpGoogleWebModeTaskPostRequestInfo> payload) throws ApiException {
+            okhttp3.Call localVarCall = googleWebModeTaskPostValidateBeforeCall(payload, null);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskPostResponseInfo>(){}.getType();
+            return localVarApiClient.execute(localVarCall, localVarReturnType);
+        }
+ 
+        public okhttp3.Call googleWebModeTaskPostAsync(List<SerpGoogleWebModeTaskPostRequestInfo> payload, final ApiCallback<SerpGoogleWebModeTaskPostResponseInfo> _callback) throws ApiException {
+ 
+            okhttp3.Call localVarCall = googleWebModeTaskPostValidateBeforeCall(payload, _callback);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskPostResponseInfo>(){}.getType();
+            localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+            return localVarCall;
+        }
+
+    public okhttp3.Call googleWebModeTasksReadyCall(final ApiCallback _callback) throws ApiException {
+       String basePath = null;
+       // Operation Servers
+       String[] localBasePaths = new String[] {  };
+
+       // Determine Base Path to Use
+       if (localCustomBaseUrl != null){
+           basePath = localCustomBaseUrl;
+       } else if ( localBasePaths.length > 0 ) {
+           basePath = localBasePaths[localHostIndex];
+       } else {
+           basePath = null;
+       }
+
+       Object localVarPostBody = null;
+
+       // create path and map variables
+          String localVarPath = "/v3/serp/google/web_mode/tasks_ready";
+   
+
+       List<Pair> localVarQueryParams = new ArrayList<Pair>();
+       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+       Map<String, String> localVarCookieParams = new HashMap<String, String>();
+       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+       final String[] localVarAccepts = {
+           "application/json"
+       };
+       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+       if (localVarAccept != null) {
+           localVarHeaderParams.put("Accept", localVarAccept);
+       }
+
+       final String[] localVarContentTypes = {
+       };
+       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+       if (localVarContentType != null) {
+           localVarHeaderParams.put("Content-Type", localVarContentType);
+       }
+
+       String[] localVarAuthNames = new String[] { "basicAuth" };
+       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call googleWebModeTasksReadyValidateBeforeCall(final ApiCallback _callback) throws ApiException {
+   
+
+       return googleWebModeTasksReadyCall(_callback);
+
+    }
+
+    public SerpGoogleWebModeTasksReadyResponseInfo googleWebModeTasksReady() throws ApiException {
+       ApiResponse<SerpGoogleWebModeTasksReadyResponseInfo> localVarResp = googleWebModeTasksReadyWithHttpInfo();
+       return localVarResp.getData();
+    }
+
+    public ApiResponse<SerpGoogleWebModeTasksReadyResponseInfo> googleWebModeTasksReadyWithHttpInfo() throws ApiException {
+       okhttp3.Call localVarCall = googleWebModeTasksReadyValidateBeforeCall(null);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTasksReadyResponseInfo>(){}.getType();
+       return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    public okhttp3.Call googleWebModeTasksReadyAsync(final ApiCallback<SerpGoogleWebModeTasksReadyResponseInfo> _callback) throws ApiException {
+
+       okhttp3.Call localVarCall = googleWebModeTasksReadyValidateBeforeCall(_callback);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTasksReadyResponseInfo>(){}.getType();
+       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+       return localVarCall;
+    }
+
+    public okhttp3.Call googleWebModeTaskGetAdvancedCall(String id, Boolean resolveGotoUrls, final ApiCallback _callback) throws ApiException {
+       String basePath = null;
+       // Operation Servers
+       String[] localBasePaths = new String[] {  };
+
+       // Determine Base Path to Use
+       if (localCustomBaseUrl != null){
+           basePath = localCustomBaseUrl;
+       } else if ( localBasePaths.length > 0 ) {
+           basePath = localBasePaths[localHostIndex];
+       } else {
+           basePath = null;
+       }
+
+       Object localVarPostBody = null;
+
+       // create path and map variables
+   
+       String localVarPath = "/v3/serp/google/web_mode/task_get/advanced/{id}".replace("{" + "id" + "}", localVarApiClient.escapeString(id.toString()));
+
+
+       List<Pair> localVarQueryParams = new ArrayList<Pair>();
+       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+       Map<String, String> localVarCookieParams = new HashMap<String, String>();
+       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+       if (resolveGotoUrls != null) {
+           localVarQueryParams.addAll(localVarApiClient.parameterToPair("resolve_goto_urls", resolveGotoUrls));
+       }
+
+       final String[] localVarAccepts = {
+           "application/json"
+       };
+       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+       if (localVarAccept != null) {
+           localVarHeaderParams.put("Accept", localVarAccept);
+       }
+
+       final String[] localVarContentTypes = {
+       };
+       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+       if (localVarContentType != null) {
+           localVarHeaderParams.put("Content-Type", localVarContentType);
+       }
+
+       String[] localVarAuthNames = new String[] { "basicAuth" };
+       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call googleWebModeTaskGetAdvancedValidateBeforeCall(String id, Boolean resolveGotoUrls, final ApiCallback _callback) throws ApiException {
+   
+       // verify the required parameter 'id' is set
+       if (id == null) {
+           throw new ApiException("Missing the required parameter 'id' when calling googleWebModeTaskGetAdvanced(Async)");
+       }
+   
+
+       return googleWebModeTaskGetAdvancedCall(id, resolveGotoUrls, _callback);
+
+    }
+
+    public SerpGoogleWebModeTaskGetAdvancedResponseInfo googleWebModeTaskGetAdvanced(String id, Boolean resolveGotoUrls) throws ApiException {
+       ApiResponse<SerpGoogleWebModeTaskGetAdvancedResponseInfo> localVarResp = googleWebModeTaskGetAdvancedWithHttpInfo(id, resolveGotoUrls);
+       return localVarResp.getData();
+    }
+
+    public ApiResponse<SerpGoogleWebModeTaskGetAdvancedResponseInfo> googleWebModeTaskGetAdvancedWithHttpInfo(String id, Boolean resolveGotoUrls) throws ApiException {
+       okhttp3.Call localVarCall = googleWebModeTaskGetAdvancedValidateBeforeCall(id, resolveGotoUrls, null);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetAdvancedResponseInfo>(){}.getType();
+       return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetAdvancedAsync(String id, Boolean resolveGotoUrls, final ApiCallback<SerpGoogleWebModeTaskGetAdvancedResponseInfo> _callback) throws ApiException {
+
+       okhttp3.Call localVarCall = googleWebModeTaskGetAdvancedValidateBeforeCall(id, resolveGotoUrls, _callback);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetAdvancedResponseInfo>(){}.getType();
+       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+       return localVarCall;
+    }
+    
+
+
+
+
+    public SerpGoogleWebModeTaskGetAdvancedResponseInfo googleWebModeTaskGetAdvanced(String id) throws ApiException {
+       return googleWebModeTaskGetAdvanced(id, null);
+    }
+
+    public ApiResponse<SerpGoogleWebModeTaskGetAdvancedResponseInfo> googleWebModeTaskGetAdvancedWithHttpInfo(String id) throws ApiException {
+       return googleWebModeTaskGetAdvancedWithHttpInfo(id, null);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetAdvancedAsync(String id, final ApiCallback<SerpGoogleWebModeTaskGetAdvancedResponseInfo> _callback) throws ApiException {
+       return googleWebModeTaskGetAdvancedAsync(id, null, _callback);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetRegularCall(String id, Boolean resolveGotoUrls, final ApiCallback _callback) throws ApiException {
+       String basePath = null;
+       // Operation Servers
+       String[] localBasePaths = new String[] {  };
+
+       // Determine Base Path to Use
+       if (localCustomBaseUrl != null){
+           basePath = localCustomBaseUrl;
+       } else if ( localBasePaths.length > 0 ) {
+           basePath = localBasePaths[localHostIndex];
+       } else {
+           basePath = null;
+       }
+
+       Object localVarPostBody = null;
+
+       // create path and map variables
+   
+       String localVarPath = "/v3/serp/google/web_mode/task_get/regular/{id}".replace("{" + "id" + "}", localVarApiClient.escapeString(id.toString()));
+
+
+       List<Pair> localVarQueryParams = new ArrayList<Pair>();
+       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+       Map<String, String> localVarCookieParams = new HashMap<String, String>();
+       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+       if (resolveGotoUrls != null) {
+           localVarQueryParams.addAll(localVarApiClient.parameterToPair("resolve_goto_urls", resolveGotoUrls));
+       }
+
+       final String[] localVarAccepts = {
+           "application/json"
+       };
+       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+       if (localVarAccept != null) {
+           localVarHeaderParams.put("Accept", localVarAccept);
+       }
+
+       final String[] localVarContentTypes = {
+       };
+       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+       if (localVarContentType != null) {
+           localVarHeaderParams.put("Content-Type", localVarContentType);
+       }
+
+       String[] localVarAuthNames = new String[] { "basicAuth" };
+       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call googleWebModeTaskGetRegularValidateBeforeCall(String id, Boolean resolveGotoUrls, final ApiCallback _callback) throws ApiException {
+   
+       // verify the required parameter 'id' is set
+       if (id == null) {
+           throw new ApiException("Missing the required parameter 'id' when calling googleWebModeTaskGetRegular(Async)");
+       }
+   
+
+       return googleWebModeTaskGetRegularCall(id, resolveGotoUrls, _callback);
+
+    }
+
+    public SerpGoogleWebModeTaskGetRegularResponseInfo googleWebModeTaskGetRegular(String id, Boolean resolveGotoUrls) throws ApiException {
+       ApiResponse<SerpGoogleWebModeTaskGetRegularResponseInfo> localVarResp = googleWebModeTaskGetRegularWithHttpInfo(id, resolveGotoUrls);
+       return localVarResp.getData();
+    }
+
+    public ApiResponse<SerpGoogleWebModeTaskGetRegularResponseInfo> googleWebModeTaskGetRegularWithHttpInfo(String id, Boolean resolveGotoUrls) throws ApiException {
+       okhttp3.Call localVarCall = googleWebModeTaskGetRegularValidateBeforeCall(id, resolveGotoUrls, null);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetRegularResponseInfo>(){}.getType();
+       return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetRegularAsync(String id, Boolean resolveGotoUrls, final ApiCallback<SerpGoogleWebModeTaskGetRegularResponseInfo> _callback) throws ApiException {
+
+       okhttp3.Call localVarCall = googleWebModeTaskGetRegularValidateBeforeCall(id, resolveGotoUrls, _callback);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetRegularResponseInfo>(){}.getType();
+       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+       return localVarCall;
+    }
+    
+
+
+
+
+    public SerpGoogleWebModeTaskGetRegularResponseInfo googleWebModeTaskGetRegular(String id) throws ApiException {
+       return googleWebModeTaskGetRegular(id, null);
+    }
+
+    public ApiResponse<SerpGoogleWebModeTaskGetRegularResponseInfo> googleWebModeTaskGetRegularWithHttpInfo(String id) throws ApiException {
+       return googleWebModeTaskGetRegularWithHttpInfo(id, null);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetRegularAsync(String id, final ApiCallback<SerpGoogleWebModeTaskGetRegularResponseInfo> _callback) throws ApiException {
+       return googleWebModeTaskGetRegularAsync(id, null, _callback);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetHtmlCall(String id, final ApiCallback _callback) throws ApiException {
+       String basePath = null;
+       // Operation Servers
+       String[] localBasePaths = new String[] {  };
+
+       // Determine Base Path to Use
+       if (localCustomBaseUrl != null){
+           basePath = localCustomBaseUrl;
+       } else if ( localBasePaths.length > 0 ) {
+           basePath = localBasePaths[localHostIndex];
+       } else {
+           basePath = null;
+       }
+
+       Object localVarPostBody = null;
+
+       // create path and map variables
+   
+       String localVarPath = "/v3/serp/google/web_mode/task_get/html/{id}".replace("{" + "id" + "}", localVarApiClient.escapeString(id.toString()));
+
+
+       List<Pair> localVarQueryParams = new ArrayList<Pair>();
+       List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+       Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+       Map<String, String> localVarCookieParams = new HashMap<String, String>();
+       Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+       final String[] localVarAccepts = {
+           "application/json"
+       };
+       final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+       if (localVarAccept != null) {
+           localVarHeaderParams.put("Accept", localVarAccept);
+       }
+
+       final String[] localVarContentTypes = {
+       };
+       final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+       if (localVarContentType != null) {
+           localVarHeaderParams.put("Content-Type", localVarContentType);
+       }
+
+       String[] localVarAuthNames = new String[] { "basicAuth" };
+       return localVarApiClient.buildCall(basePath, localVarPath, "GET", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+    }
+
+    @SuppressWarnings("rawtypes")
+    private okhttp3.Call googleWebModeTaskGetHtmlValidateBeforeCall(String id, final ApiCallback _callback) throws ApiException {
+   
+       // verify the required parameter 'id' is set
+       if (id == null) {
+           throw new ApiException("Missing the required parameter 'id' when calling googleWebModeTaskGetHtml(Async)");
+       }
+   
+
+       return googleWebModeTaskGetHtmlCall(id, _callback);
+
+    }
+
+    public SerpGoogleWebModeTaskGetHtmlResponseInfo googleWebModeTaskGetHtml(String id) throws ApiException {
+       ApiResponse<SerpGoogleWebModeTaskGetHtmlResponseInfo> localVarResp = googleWebModeTaskGetHtmlWithHttpInfo(id);
+       return localVarResp.getData();
+    }
+
+    public ApiResponse<SerpGoogleWebModeTaskGetHtmlResponseInfo> googleWebModeTaskGetHtmlWithHttpInfo(String id) throws ApiException {
+       okhttp3.Call localVarCall = googleWebModeTaskGetHtmlValidateBeforeCall(id, null);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetHtmlResponseInfo>(){}.getType();
+       return localVarApiClient.execute(localVarCall, localVarReturnType);
+    }
+
+    public okhttp3.Call googleWebModeTaskGetHtmlAsync(String id, final ApiCallback<SerpGoogleWebModeTaskGetHtmlResponseInfo> _callback) throws ApiException {
+
+       okhttp3.Call localVarCall = googleWebModeTaskGetHtmlValidateBeforeCall(id, _callback);
+       Type localVarReturnType = new TypeToken<SerpGoogleWebModeTaskGetHtmlResponseInfo>(){}.getType();
+       localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+       return localVarCall;
+    }
+
+    public okhttp3.Call googleWebModeLiveAdvancedCall(List<SerpGoogleWebModeLiveAdvancedRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+           String basePath = null;
+           // Operation Servers
+           String[] localBasePaths = new String[] {  };
+
+           // Determine Base Path to Use
+           if (localCustomBaseUrl != null){
+               basePath = localCustomBaseUrl;
+           } else if ( localBasePaths.length > 0 ) {
+               basePath = localBasePaths[localHostIndex];
+           } else {
+               basePath = null;
+           }
+
+           Object localVarPostBody = payload;
+
+           // create path and map variables
+           String localVarPath = "/v3/serp/google/web_mode/live/advanced";
+
+           List<Pair> localVarQueryParams = new ArrayList<Pair>();
+           List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+           Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+           Map<String, String> localVarCookieParams = new HashMap<String, String>();
+           Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+           final String[] localVarAccepts = {
+               "application/json"
+           };
+           final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+           if (localVarAccept != null) {
+               localVarHeaderParams.put("Accept", localVarAccept);
+           }
+
+           final String[] localVarContentTypes = {
+               "application/json"
+           };
+           final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+           if (localVarContentType != null) {
+               localVarHeaderParams.put("Content-Type", localVarContentType);
+           }
+
+           String[] localVarAuthNames = new String[] { "basicAuth" };
+           return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+       }
+
+        @SuppressWarnings("rawtypes")
+        private okhttp3.Call googleWebModeLiveAdvancedValidateBeforeCall(List<SerpGoogleWebModeLiveAdvancedRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+            return googleWebModeLiveAdvancedCall(payload, _callback);
+ 
+        }
+ 
+        public SerpGoogleWebModeLiveAdvancedResponseInfo googleWebModeLiveAdvanced(List<SerpGoogleWebModeLiveAdvancedRequestInfo> payload) throws ApiException {
+            ApiResponse<SerpGoogleWebModeLiveAdvancedResponseInfo> localVarResp = googleWebModeLiveAdvancedWithHttpInfo(payload);
+            return localVarResp.getData();
+        }
+ 
+        public ApiResponse<SerpGoogleWebModeLiveAdvancedResponseInfo> googleWebModeLiveAdvancedWithHttpInfo(List<SerpGoogleWebModeLiveAdvancedRequestInfo> payload) throws ApiException {
+            okhttp3.Call localVarCall = googleWebModeLiveAdvancedValidateBeforeCall(payload, null);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveAdvancedResponseInfo>(){}.getType();
+            return localVarApiClient.execute(localVarCall, localVarReturnType);
+        }
+ 
+        public okhttp3.Call googleWebModeLiveAdvancedAsync(List<SerpGoogleWebModeLiveAdvancedRequestInfo> payload, final ApiCallback<SerpGoogleWebModeLiveAdvancedResponseInfo> _callback) throws ApiException {
+ 
+            okhttp3.Call localVarCall = googleWebModeLiveAdvancedValidateBeforeCall(payload, _callback);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveAdvancedResponseInfo>(){}.getType();
+            localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+            return localVarCall;
+        }
+
+    public okhttp3.Call googleWebModeLiveRegularCall(List<SerpGoogleWebModeLiveRegularRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+           String basePath = null;
+           // Operation Servers
+           String[] localBasePaths = new String[] {  };
+
+           // Determine Base Path to Use
+           if (localCustomBaseUrl != null){
+               basePath = localCustomBaseUrl;
+           } else if ( localBasePaths.length > 0 ) {
+               basePath = localBasePaths[localHostIndex];
+           } else {
+               basePath = null;
+           }
+
+           Object localVarPostBody = payload;
+
+           // create path and map variables
+           String localVarPath = "/v3/serp/google/web_mode/live/regular";
+
+           List<Pair> localVarQueryParams = new ArrayList<Pair>();
+           List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+           Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+           Map<String, String> localVarCookieParams = new HashMap<String, String>();
+           Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+           final String[] localVarAccepts = {
+               "application/json"
+           };
+           final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+           if (localVarAccept != null) {
+               localVarHeaderParams.put("Accept", localVarAccept);
+           }
+
+           final String[] localVarContentTypes = {
+               "application/json"
+           };
+           final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+           if (localVarContentType != null) {
+               localVarHeaderParams.put("Content-Type", localVarContentType);
+           }
+
+           String[] localVarAuthNames = new String[] { "basicAuth" };
+           return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+       }
+
+        @SuppressWarnings("rawtypes")
+        private okhttp3.Call googleWebModeLiveRegularValidateBeforeCall(List<SerpGoogleWebModeLiveRegularRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+            return googleWebModeLiveRegularCall(payload, _callback);
+ 
+        }
+ 
+        public SerpGoogleWebModeLiveRegularResponseInfo googleWebModeLiveRegular(List<SerpGoogleWebModeLiveRegularRequestInfo> payload) throws ApiException {
+            ApiResponse<SerpGoogleWebModeLiveRegularResponseInfo> localVarResp = googleWebModeLiveRegularWithHttpInfo(payload);
+            return localVarResp.getData();
+        }
+ 
+        public ApiResponse<SerpGoogleWebModeLiveRegularResponseInfo> googleWebModeLiveRegularWithHttpInfo(List<SerpGoogleWebModeLiveRegularRequestInfo> payload) throws ApiException {
+            okhttp3.Call localVarCall = googleWebModeLiveRegularValidateBeforeCall(payload, null);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveRegularResponseInfo>(){}.getType();
+            return localVarApiClient.execute(localVarCall, localVarReturnType);
+        }
+ 
+        public okhttp3.Call googleWebModeLiveRegularAsync(List<SerpGoogleWebModeLiveRegularRequestInfo> payload, final ApiCallback<SerpGoogleWebModeLiveRegularResponseInfo> _callback) throws ApiException {
+ 
+            okhttp3.Call localVarCall = googleWebModeLiveRegularValidateBeforeCall(payload, _callback);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveRegularResponseInfo>(){}.getType();
+            localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
+            return localVarCall;
+        }
+
+    public okhttp3.Call googleWebModeLiveHtmlCall(List<SerpGoogleWebModeLiveHtmlRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+           String basePath = null;
+           // Operation Servers
+           String[] localBasePaths = new String[] {  };
+
+           // Determine Base Path to Use
+           if (localCustomBaseUrl != null){
+               basePath = localCustomBaseUrl;
+           } else if ( localBasePaths.length > 0 ) {
+               basePath = localBasePaths[localHostIndex];
+           } else {
+               basePath = null;
+           }
+
+           Object localVarPostBody = payload;
+
+           // create path and map variables
+           String localVarPath = "/v3/serp/google/web_mode/live/html";
+
+           List<Pair> localVarQueryParams = new ArrayList<Pair>();
+           List<Pair> localVarCollectionQueryParams = new ArrayList<Pair>();
+           Map<String, String> localVarHeaderParams = new HashMap<String, String>();
+           Map<String, String> localVarCookieParams = new HashMap<String, String>();
+           Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+           final String[] localVarAccepts = {
+               "application/json"
+           };
+           final String localVarAccept = localVarApiClient.selectHeaderAccept(localVarAccepts);
+           if (localVarAccept != null) {
+               localVarHeaderParams.put("Accept", localVarAccept);
+           }
+
+           final String[] localVarContentTypes = {
+               "application/json"
+           };
+           final String localVarContentType = localVarApiClient.selectHeaderContentType(localVarContentTypes);
+           if (localVarContentType != null) {
+               localVarHeaderParams.put("Content-Type", localVarContentType);
+           }
+
+           String[] localVarAuthNames = new String[] { "basicAuth" };
+           return localVarApiClient.buildCall(basePath, localVarPath, "POST", localVarQueryParams, localVarCollectionQueryParams, localVarPostBody, localVarHeaderParams, localVarCookieParams, localVarFormParams, localVarAuthNames, _callback);
+       }
+
+        @SuppressWarnings("rawtypes")
+        private okhttp3.Call googleWebModeLiveHtmlValidateBeforeCall(List<SerpGoogleWebModeLiveHtmlRequestInfo> payload, final ApiCallback _callback) throws ApiException {
+            return googleWebModeLiveHtmlCall(payload, _callback);
+ 
+        }
+ 
+        public SerpGoogleWebModeLiveHtmlResponseInfo googleWebModeLiveHtml(List<SerpGoogleWebModeLiveHtmlRequestInfo> payload) throws ApiException {
+            ApiResponse<SerpGoogleWebModeLiveHtmlResponseInfo> localVarResp = googleWebModeLiveHtmlWithHttpInfo(payload);
+            return localVarResp.getData();
+        }
+ 
+        public ApiResponse<SerpGoogleWebModeLiveHtmlResponseInfo> googleWebModeLiveHtmlWithHttpInfo(List<SerpGoogleWebModeLiveHtmlRequestInfo> payload) throws ApiException {
+            okhttp3.Call localVarCall = googleWebModeLiveHtmlValidateBeforeCall(payload, null);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveHtmlResponseInfo>(){}.getType();
+            return localVarApiClient.execute(localVarCall, localVarReturnType);
+        }
+ 
+        public okhttp3.Call googleWebModeLiveHtmlAsync(List<SerpGoogleWebModeLiveHtmlRequestInfo> payload, final ApiCallback<SerpGoogleWebModeLiveHtmlResponseInfo> _callback) throws ApiException {
+ 
+            okhttp3.Call localVarCall = googleWebModeLiveHtmlValidateBeforeCall(payload, _callback);
+            Type localVarReturnType = new TypeToken<SerpGoogleWebModeLiveHtmlResponseInfo>(){}.getType();
             localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
             return localVarCall;
         }

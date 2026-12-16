@@ -49,8 +49,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     DomainAnalyticsApi apiInstance = new DomainAnalyticsApi(defaultClient);
     DomainAnalyticsIdListRequestInfo model = new DomainAnalyticsIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:20:14 +00:00")
-        .datetimeTo("2026-11-21 16:20:14 +00:00")
+        .datetimeFrom("2026-12-13 08:40:51 +00:00")
+        .datetimeTo("2026-12-15 08:40:51 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")
@@ -651,8 +651,8 @@ public class Example {
     DomainAnalyticsApi apiInstance = new DomainAnalyticsApi(defaultClient);
     DomainAnalyticsTechnologiesTechnologyStatsLiveRequestInfo model = new DomainAnalyticsTechnologiesTechnologyStatsLiveRequestInfo()
         .technology("jQuery")
-        .dateFrom("2026-08-22")
-        .dateTo("2026-10-22");
+        .dateFrom("2026-09-16")
+        .dateTo("2026-11-16");
     DomainAnalyticsTechnologiesTechnologyStatsLiveResponseInfo response = apiInstance.technologiesTechnologyStatsLive(List.of(model));
     System.out.println(result);
   } catch (ApiException e) {

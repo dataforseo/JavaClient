@@ -15,6 +15,6 @@
 **spell** | **SpellInfo** | <em>autocorrection of the search engine</em><br>if the search engine provided results for a keyword that was corrected, we will specify the keyword corrected by the search engine and the type of autocorrection |[optional]|
 **itemTypes** | **List<String>** | <em>types of search results found in Amazon SERP</em><br>contains types of all search results (<code>items</code>) found in the returned SERP<br>possible item types:<br><code>amazon_serp</code>, <code>amazon_paid</code>, <code>editorial_recommendations</code>, <code>top_rated_from_our_brands</code>, <code>related_searches</code> |[optional]|
 **seResultsCount** | **Long** | <em>search engine results count</em> |[optional]|
-**categories** | **Object** | <em>amazon product departments and subcategories</em> |[optional]|
+**categories** | **List<String>** | <em>amazon product departments and subcategories</em> |[optional]|
 **itemsCount** | **Long** | <em>the number of results returned in the <strong><code>items</code></strong> array</em> |[optional]|
 **items** | **List<BaseMerchantAmazonElementItem>** | <em>Amazon product items</em> |[optional]|

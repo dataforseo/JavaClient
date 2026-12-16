@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsHistoricalLiveItem  {
   }
 
   /**
-   * <em>year</em>
+   * year
    * @return year
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsHistoricalLiveItem  {
   }
 
   /**
-   * <em>month</em>
+   * month
    * @return month
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsHistoricalLiveItem  {
   }
 
   /**
-   * <em>aggregated mentions metrics for the given month of a year</em>
+   * aggregated mentions metrics for the given month of a year
    * @return metrics
    */
   @javax.annotation.Nullable

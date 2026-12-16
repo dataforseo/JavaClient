@@ -62,9 +62,9 @@ public class OnPageInstantPagesResultInfo  {
 
   public static final String SERIALIZED_NAME_CRAWL_STATUS = "crawl_status";
   @SerializedName(SERIALIZED_NAME_CRAWL_STATUS)
-  private Object crawlStatus;
+  private CrawlStatusInfo crawlStatus;
 
-  public OnPageInstantPagesResultInfo crawlStatus(Object crawlStatus) {
+  public OnPageInstantPagesResultInfo crawlStatus(CrawlStatusInfo crawlStatus) {
     this.crawlStatus = crawlStatus;
     return this;
   }
@@ -74,11 +74,11 @@ public class OnPageInstantPagesResultInfo  {
    * @return crawlStatus
    */
   @javax.annotation.Nullable
-  public Object getCrawlStatus() {
+  public CrawlStatusInfo getCrawlStatus() {
     return crawlStatus;
   }
 
-  public void setCrawlStatus(Object crawlStatus) {
+  public void setCrawlStatus(CrawlStatusInfo crawlStatus) {
     this.crawlStatus = crawlStatus;
   }
 

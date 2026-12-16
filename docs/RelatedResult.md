@@ -27,4 +27,4 @@
 **price** | **PriceInfo** | <em>price of booking a place for the specified dates of stay</em> |[optional]|
 **highlighted** | **List<String>** | <em>words highlighted in bold within the results <code>description</code></em> |[optional]|
 **aboutThisResult** | **AboutThisResultElement** | <em>contains information from the 'About this result' panel</em><br><strong>Note:</strong> this object is deprecated and always returns <code>null</code> |[optional]|
-**timestamp** | **String** | <em>date and time when the result was published</em><br>in the UTC format: “yyyy-mm-dd hh-mm-ss +00:00”<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code> |[optional]|
+**timestamp** | **String** | <em>date and time when the result was published</em><br>in the UTC format: 'yyyy-mm-dd hh-mm-ss +00:00'<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code> |[optional]|

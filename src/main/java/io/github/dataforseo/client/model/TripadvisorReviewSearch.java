@@ -407,9 +407,9 @@ public class TripadvisorReviewSearch  {
 
   public static final String SERIALIZED_NAME_REVIEW_HIGHLIGHTS = "review_highlights";
   @SerializedName(SERIALIZED_NAME_REVIEW_HIGHLIGHTS)
-  private Object reviewHighlights;
+  private List<ReviewHighlights> reviewHighlights;
 
-  public TripadvisorReviewSearch reviewHighlights(Object reviewHighlights) {
+  public TripadvisorReviewSearch reviewHighlights(List<ReviewHighlights> reviewHighlights) {
     this.reviewHighlights = reviewHighlights;
     return this;
   }
@@ -419,11 +419,11 @@ public class TripadvisorReviewSearch  {
    * @return reviewHighlights
    */
   @javax.annotation.Nullable
-  public Object getReviewHighlights() {
+  public List<ReviewHighlights> getReviewHighlights() {
     return reviewHighlights;
   }
 
-  public void setReviewHighlights(Object reviewHighlights) {
+  public void setReviewHighlights(List<ReviewHighlights> reviewHighlights) {
     this.reviewHighlights = reviewHighlights;
   }
 

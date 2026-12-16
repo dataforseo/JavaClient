@@ -83,6 +83,29 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public AiOverviewSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_ASYNCHRONOUS_AI_OVERVIEW = "asynchronous_ai_overview";
   @SerializedName(SERIALIZED_NAME_ASYNCHRONOUS_AI_OVERVIEW)
   private Boolean asynchronousAiOverview;
@@ -220,6 +243,7 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, aiOverviewSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, aiOverviewSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, aiOverviewSerpElementItem.page) &&
         Objects.equals(this.asynchronousAiOverview, aiOverviewSerpElementItem.asynchronousAiOverview) &&
         Objects.equals(this.markdown, aiOverviewSerpElementItem.markdown) &&
         Objects.equals(this.items, aiOverviewSerpElementItem.items) &&
@@ -234,7 +258,7 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, asynchronousAiOverview, markdown, items, references);
+  return Objects.hash(rankGroup, rankAbsolute, page, asynchronousAiOverview, markdown, items, references);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -251,6 +275,7 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    asynchronousAiOverview: ").append(toIndentedString(asynchronousAiOverview)).append("\n");
     sb.append("    markdown: ").append(toIndentedString(markdown)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
@@ -278,7 +303,6 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -286,6 +310,8 @@ public class AiOverviewSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("asynchronous_ai_overview");
     

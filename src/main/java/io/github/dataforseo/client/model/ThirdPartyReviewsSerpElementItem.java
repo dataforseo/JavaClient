@@ -83,6 +83,29 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public ThirdPartyReviewsSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_REVIEWS_COUNT = "reviews_count";
   @SerializedName(SERIALIZED_NAME_REVIEWS_COUNT)
   private Long reviewsCount;
@@ -220,6 +243,7 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, thirdPartyReviewsSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, thirdPartyReviewsSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, thirdPartyReviewsSerpElementItem.page) &&
         Objects.equals(this.reviewsCount, thirdPartyReviewsSerpElementItem.reviewsCount) &&
         Objects.equals(this.title, thirdPartyReviewsSerpElementItem.title) &&
         Objects.equals(this.url, thirdPartyReviewsSerpElementItem.url) &&
@@ -234,7 +258,7 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, reviewsCount, title, url, rating);
+  return Objects.hash(rankGroup, rankAbsolute, page, reviewsCount, title, url, rating);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -251,6 +275,7 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    reviewsCount: ").append(toIndentedString(reviewsCount)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    url: ").append(toIndentedString(url)).append("\n");
@@ -278,7 +303,6 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -286,6 +310,8 @@ public class ThirdPartyReviewsSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("reviews_count");
     

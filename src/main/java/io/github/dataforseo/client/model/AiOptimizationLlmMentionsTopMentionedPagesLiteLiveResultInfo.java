@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiteLiveResultInfo  {
   }
 
   /**
-   * <em>total number of results</em>
+   * total number of results
    * @return totalCount
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiteLiveResultInfo  {
   }
 
   /**
-   * <em>offset in the results array of the returned mentions data</em><br><code>offset</code> specified in the request
+   * offset in the results array of the returned mentions dataoffset specified in the request
    * @return offset
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiteLiveResultInfo  {
   }
 
   /**
-   * <em>number of items in the results array</em>
+   * number of items in the results array
    * @return itemsCount
    */
   @javax.annotation.Nullable
@@ -116,7 +116,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiteLiveResultInfo  {
   }
 
   /**
-   * <em>aggregated mentions metrics summary</em><br>contains overall aggregated LLM mention metrics across all found domains, grouped by various dimensions</br>in this case, the value will be <code>null</code>
+   * aggregated mentions metrics summarycontains overall aggregated LLM mention metrics across all found domains, grouped by various dimensionsin this case, the value will be null
    * @return aggregatedMetrics
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class AiOptimizationLlmMentionsTopMentionedPagesLiteLiveResultInfo  {
   }
 
   /**
-   * <em>contains relevant mentions data</em>
+   * contains relevant mentions data
    * @return items
    */
   @javax.annotation.Nullable

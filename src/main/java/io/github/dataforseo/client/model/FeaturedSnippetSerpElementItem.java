@@ -83,6 +83,29 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public FeaturedSnippetSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_DOMAIN = "domain";
   @SerializedName(SERIALIZED_NAME_DOMAIN)
   private String domain;
@@ -231,7 +254,7 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
   /**
-   * <em>date and time when the result was published</em><br>in the UTC format: “yyyy-mm-dd hh-mm-ss +00:00”<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
+   * <em>date and time when the result was published</em><br>in the UTC format: 'yyyy-mm-dd hh-mm-ss +00:00'<br>example:<br><code class='long-string'>2019-11-15 12:57:46 +00:00</code>
    * @return timestamp
    */
   @javax.annotation.Nullable
@@ -335,6 +358,7 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, featuredSnippetSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, featuredSnippetSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, featuredSnippetSerpElementItem.page) &&
         Objects.equals(this.domain, featuredSnippetSerpElementItem.domain) &&
         Objects.equals(this.title, featuredSnippetSerpElementItem.title) &&
         Objects.equals(this.description, featuredSnippetSerpElementItem.description) &&
@@ -354,7 +378,7 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, domain, title, description, url, breadcrumb, featuredTitle, timestamp, images, table);
+  return Objects.hash(rankGroup, rankAbsolute, page, domain, title, description, url, breadcrumb, featuredTitle, timestamp, images, table);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -371,6 +395,7 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    domain: ").append(toIndentedString(domain)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
@@ -403,7 +428,6 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -411,6 +435,8 @@ public class FeaturedSnippetSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("domain");
     

@@ -83,6 +83,29 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public KnowledgeGraphSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -335,6 +358,7 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, knowledgeGraphSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, knowledgeGraphSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, knowledgeGraphSerpElementItem.page) &&
         Objects.equals(this.title, knowledgeGraphSerpElementItem.title) &&
         Objects.equals(this.subtitle, knowledgeGraphSerpElementItem.subtitle) &&
         Objects.equals(this.description, knowledgeGraphSerpElementItem.description) &&
@@ -354,7 +378,7 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, subtitle, description, cardId, url, imageUrl, logoUrl, cid, items);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, subtitle, description, cardId, url, imageUrl, logoUrl, cid, items);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -371,6 +395,7 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    subtitle: ").append(toIndentedString(subtitle)).append("\n");
     sb.append("    description: ").append(toIndentedString(description)).append("\n");
@@ -403,7 +428,6 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -411,6 +435,8 @@ public class KnowledgeGraphSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

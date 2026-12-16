@@ -21,6 +21,14 @@ All URIs are relative to *https://api.dataforseo.com*
 | [**googleOrganicLiveRegular**](SerpApi.md#googleOrganicLiveRegular) | **POST**  /v3/serp/google/organic/live/regular  |
 | [**googleOrganicLiveAdvanced**](SerpApi.md#googleOrganicLiveAdvanced) | **POST**  /v3/serp/google/organic/live/advanced  |
 | [**googleOrganicLiveHtml**](SerpApi.md#googleOrganicLiveHtml) | **POST**  /v3/serp/google/organic/live/html  |
+| [**googleWebModeTaskPost**](SerpApi.md#googleWebModeTaskPost) | **POST**  /v3/serp/google/web_mode/task_post  |
+| [**googleWebModeTasksReady**](SerpApi.md#googleWebModeTasksReady) | **GET**  /v3/serp/google/web_mode/tasks_ready  |
+| [**googleWebModeTaskGetAdvanced**](SerpApi.md#googleWebModeTaskGetAdvanced) | **GET**  /v3/serp/google/web_mode/task_get/advanced/{id}  |
+| [**googleWebModeTaskGetRegular**](SerpApi.md#googleWebModeTaskGetRegular) | **GET**  /v3/serp/google/web_mode/task_get/regular/{id}  |
+| [**googleWebModeTaskGetHtml**](SerpApi.md#googleWebModeTaskGetHtml) | **GET**  /v3/serp/google/web_mode/task_get/html/{id}  |
+| [**googleWebModeLiveAdvanced**](SerpApi.md#googleWebModeLiveAdvanced) | **POST**  /v3/serp/google/web_mode/live/advanced  |
+| [**googleWebModeLiveRegular**](SerpApi.md#googleWebModeLiveRegular) | **POST**  /v3/serp/google/web_mode/live/regular  |
+| [**googleWebModeLiveHtml**](SerpApi.md#googleWebModeLiveHtml) | **POST**  /v3/serp/google/web_mode/live/html  |
 | [**googleAiModeLanguages**](SerpApi.md#googleAiModeLanguages) | **GET**  /v3/serp/google/ai_mode/languages  |
 | [**googleAiModeTaskPost**](SerpApi.md#googleAiModeTaskPost) | **POST**  /v3/serp/google/ai_mode/task_post  |
 | [**googleAiModeTasksReady**](SerpApi.md#googleAiModeTasksReady) | **GET**  /v3/serp/google/ai_mode/tasks_ready  |
@@ -210,8 +218,8 @@ public class Example {
     basicAuth.setPassword("PASSWORD");
     SerpApi apiInstance = new SerpApi(defaultClient);
     SerpIdListRequestInfo model = new SerpIdListRequestInfo()
-        .datetimeFrom("2026-11-19 16:16:03 +00:00")
-        .datetimeTo("2026-11-21 16:16:03 +00:00")
+        .datetimeFrom("2026-12-13 08:33:21 +00:00")
+        .datetimeTo("2026-12-15 08:33:21 +00:00")
         .limit(10)
         .offset(0)
         .sort("desc")
@@ -1366,6 +1374,578 @@ public class Example {
 ### Return type
 
 [**SerpGoogleOrganicLiveHtmlResponseInfo**](SerpGoogleOrganicLiveHtmlResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeTaskPost"></a>
+# **googleWebModeTaskPost**
+> SerpGoogleWebModeTaskPostResponseInfo googleWebModeTaskPost()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    SerpGoogleWebModeTaskPostRequestInfo model = new SerpGoogleWebModeTaskPostRequestInfo()
+        .languageCode("en")
+        .locationCode(2840)
+        .keyword("albert einstein")
+        .device("desktop")
+        .resolveGotoUrls(true)
+        .priority(2)
+        .tag("some_string_123")
+        .postbackUrl("https://your-server.com/postbackscript.php")
+        .postbackData("advanced");
+    SerpGoogleWebModeTaskPostResponseInfo response = apiInstance.googleWebModeTaskPost(List.of(model));
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeTaskPost");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+    | Name | Type | Description  | Notes |
+    |------------- | ------------- | ------------- | -------------|
+    | **** | [**List&lt;List<SerpGoogleWebModeTaskPostRequestInfo>&gt;**](List<SerpGoogleWebModeTaskPostRequestInfo>.md)|  | [optional] |
+
+
+
+### Return type
+
+[**SerpGoogleWebModeTaskPostResponseInfo**](SerpGoogleWebModeTaskPostResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeTasksReady"></a>
+# **googleWebModeTasksReady**
+> SerpGoogleWebModeTasksReadyResponseInfo googleWebModeTasksReady()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+
+    SerpGoogleWebModeTasksReadyResponseInfo response = apiInstance.googleWebModeTasksReady();
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeTasksReady");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+
+    
+This endpoint does not need any parameter.
+    
+
+
+### Return type
+
+[**SerpGoogleWebModeTasksReadyResponseInfo**](SerpGoogleWebModeTasksReadyResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeTaskGetAdvanced"></a>
+# **googleWebModeTaskGetAdvanced**
+> SerpGoogleWebModeTaskGetAdvancedResponseInfo googleWebModeTaskGetAdvanced()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    String id = "00000000-0000-0000-0000-000000000000";
+    SerpGoogleWebModeTaskGetAdvancedResponseInfo response = apiInstance.googleWebModeTaskGetAdvanced(id);
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeTaskGetAdvanced");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+
+    
+This endpoint does not need any parameter.
+    
+
+
+### Return type
+
+[**SerpGoogleWebModeTaskGetAdvancedResponseInfo**](SerpGoogleWebModeTaskGetAdvancedResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeTaskGetRegular"></a>
+# **googleWebModeTaskGetRegular**
+> SerpGoogleWebModeTaskGetRegularResponseInfo googleWebModeTaskGetRegular()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    String id = "00000000-0000-0000-0000-000000000000";
+    SerpGoogleWebModeTaskGetRegularResponseInfo response = apiInstance.googleWebModeTaskGetRegular(id);
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeTaskGetRegular");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+
+    
+This endpoint does not need any parameter.
+    
+
+
+### Return type
+
+[**SerpGoogleWebModeTaskGetRegularResponseInfo**](SerpGoogleWebModeTaskGetRegularResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeTaskGetHtml"></a>
+# **googleWebModeTaskGetHtml**
+> SerpGoogleWebModeTaskGetHtmlResponseInfo googleWebModeTaskGetHtml()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    String id = "00000000-0000-0000-0000-000000000000";
+    SerpGoogleWebModeTaskGetHtmlResponseInfo response = apiInstance.googleWebModeTaskGetHtml(id);
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeTaskGetHtml");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+
+    
+This endpoint does not need any parameter.
+    
+
+
+### Return type
+
+[**SerpGoogleWebModeTaskGetHtmlResponseInfo**](SerpGoogleWebModeTaskGetHtmlResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeLiveAdvanced"></a>
+# **googleWebModeLiveAdvanced**
+> SerpGoogleWebModeLiveAdvancedResponseInfo googleWebModeLiveAdvanced()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    SerpGoogleWebModeLiveAdvancedRequestInfo model = new SerpGoogleWebModeLiveAdvancedRequestInfo()
+        .languageCode("en")
+        .locationCode(2840)
+        .keyword("albert einstein")
+        .resolveGotoUrls(true);
+    SerpGoogleWebModeLiveAdvancedResponseInfo response = apiInstance.googleWebModeLiveAdvanced(List.of(model));
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeLiveAdvanced");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+    | Name | Type | Description  | Notes |
+    |------------- | ------------- | ------------- | -------------|
+    | **** | [**List&lt;List<SerpGoogleWebModeLiveAdvancedRequestInfo>&gt;**](List<SerpGoogleWebModeLiveAdvancedRequestInfo>.md)|  | [optional] |
+
+
+
+### Return type
+
+[**SerpGoogleWebModeLiveAdvancedResponseInfo**](SerpGoogleWebModeLiveAdvancedResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeLiveRegular"></a>
+# **googleWebModeLiveRegular**
+> SerpGoogleWebModeLiveRegularResponseInfo googleWebModeLiveRegular()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    SerpGoogleWebModeLiveRegularRequestInfo model = new SerpGoogleWebModeLiveRegularRequestInfo()
+        .languageCode("en")
+        .locationCode(2840)
+        .keyword("albert einstein")
+        .resolveGotoUrls(true);
+    SerpGoogleWebModeLiveRegularResponseInfo response = apiInstance.googleWebModeLiveRegular(List.of(model));
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeLiveRegular");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+    | Name | Type | Description  | Notes |
+    |------------- | ------------- | ------------- | -------------|
+    | **** | [**List&lt;List<SerpGoogleWebModeLiveRegularRequestInfo>&gt;**](List<SerpGoogleWebModeLiveRegularRequestInfo>.md)|  | [optional] |
+
+
+
+### Return type
+
+[**SerpGoogleWebModeLiveRegularResponseInfo**](SerpGoogleWebModeLiveRegularResponseInfo.md)
+
+### Authorization
+
+[basicAuth](../README.md#basicAuth)
+
+### HTTP request headers
+
+ - **Content-Type**: application/json
+ - **Accept**: application/json
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Successful operation |  -  |
+
+<a id="googleWebModeLiveHtml"></a>
+# **googleWebModeLiveHtml**
+> SerpGoogleWebModeLiveHtmlResponseInfo googleWebModeLiveHtml()
+
+
+### Example
+```java
+    
+import io.github.dataforseo.client.ApiClient;
+import io.github.dataforseo.client.ApiException;
+import io.github.dataforseo.client.Configuration;
+import io.github.dataforseo.client.auth.*;
+import io.github.dataforseo.client.model.*;
+import io.github.dataforseo.client.api.SerpApi;
+import java.util.List;
+import java.util.Map;
+
+public class Example {
+  public static void main(String[] args) {
+  try {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.dataforseo.com");
+
+
+    // Configure HTTP basic authorization: basicAuth
+    HttpBasicAuth basicAuth = (HttpBasicAuth) defaultClient.getAuthentication("basicAuth");
+    basicAuth.setUsername("USERNAME");
+    basicAuth.setPassword("PASSWORD");
+    SerpApi apiInstance = new SerpApi(defaultClient);
+    SerpGoogleWebModeLiveHtmlRequestInfo model = new SerpGoogleWebModeLiveHtmlRequestInfo()
+        .languageCode("en")
+        .locationCode(2840)
+        .keyword("albert einstein");
+    SerpGoogleWebModeLiveHtmlResponseInfo response = apiInstance.googleWebModeLiveHtml(List.of(model));
+    System.out.println(result);
+  } catch (ApiException e) {
+      System.err.println("Exception when calling SerpApi#googleWebModeLiveHtml");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+    | Name | Type | Description  | Notes |
+    |------------- | ------------- | ------------- | -------------|
+    | **** | [**List&lt;List<SerpGoogleWebModeLiveHtmlRequestInfo>&gt;**](List<SerpGoogleWebModeLiveHtmlRequestInfo>.md)|  | [optional] |
+
+
+
+### Return type
+
+[**SerpGoogleWebModeLiveHtmlResponseInfo**](SerpGoogleWebModeLiveHtmlResponseInfo.md)
 
 ### Authorization
 

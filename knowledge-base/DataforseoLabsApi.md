@@ -149,8 +149,8 @@ DataforseoLabsGoogleHistoricalSerpsLiveRequestInfo model = new DataforseoLabsGoo
     .keyword("albert einstein")
     .locationCode(2840)
     .languageCode("en")
-    .dateFrom("2026-08-22")
-    .dateTo("2026-10-22");
+    .dateFrom("2026-09-16")
+    .dateTo("2026-11-16");
 DataforseoLabsGoogleHistoricalSerpsLiveResponseInfo response = apiInstance.googleHistoricalSerpsLive(List.of(model));
 ```
 

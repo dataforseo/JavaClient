@@ -83,6 +83,29 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
   }
 
 
+  public static final String SERIALIZED_NAME_PAGE = "page";
+  @SerializedName(SERIALIZED_NAME_PAGE)
+  private Integer page;
+
+  public ImagesSerpElementItem page(Integer page) {
+    this.page = page;
+    return this;
+  }
+
+  /**
+   * <em>search results page number</em><br>indicates the number of the SERP page on which the element is located
+   * @return page
+   */
+  @javax.annotation.Nullable
+  public Integer getPage() {
+    return page;
+  }
+
+  public void setPage(Integer page) {
+    this.page = page;
+  }
+
+
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
   private String title;
@@ -224,6 +247,7 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
 
         Objects.equals(this.rankGroup, imagesSerpElementItem.rankGroup) &&
         Objects.equals(this.rankAbsolute, imagesSerpElementItem.rankAbsolute) &&
+        Objects.equals(this.page, imagesSerpElementItem.page) &&
         Objects.equals(this.title, imagesSerpElementItem.title) &&
         Objects.equals(this.url, imagesSerpElementItem.url) &&
         Objects.equals(this.items, imagesSerpElementItem.items) &&
@@ -238,7 +262,7 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(rankGroup, rankAbsolute, title, url, items, relatedImageSearches);
+  return Objects.hash(rankGroup, rankAbsolute, page, title, url, items, relatedImageSearches);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -255,6 +279,7 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
 
     sb.append("    rankGroup: ").append(toIndentedString(rankGroup)).append("\n");
     sb.append("    rankAbsolute: ").append(toIndentedString(rankAbsolute)).append("\n");
+    sb.append("    page: ").append(toIndentedString(page)).append("\n");
     sb.append("    title: ").append(toIndentedString(title)).append("\n");
     sb.append("    url: ").append(toIndentedString(url)).append("\n");
     sb.append("    items: ").append(toIndentedString(items)).append("\n");
@@ -282,7 +307,6 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
     openapiFields.add("type");
-    openapiFields.add("page");
     openapiFields.add("position");
     openapiFields.add("xpath");
     openapiFields.add("rectangle");
@@ -290,6 +314,8 @@ public class ImagesSerpElementItem  extends BaseSerpApiElementItem  {
     openapiFields.add("rank_group");
     
     openapiFields.add("rank_absolute");
+    
+    openapiFields.add("page");
     
     openapiFields.add("title");
     

@@ -221,6 +221,29 @@ public class SerpGoogleAiModeLiveHtmlRequestInfo  {
   }
 
 
+  public static final String SERIALIZED_NAME_EXPAND_CITATIONS = "expand_citations";
+  @SerializedName(SERIALIZED_NAME_EXPAND_CITATIONS)
+  private Boolean expandCitations;
+
+  public SerpGoogleAiModeLiveHtmlRequestInfo expandCitations(Boolean expandCitations) {
+    this.expandCitations = expandCitations;
+    return this;
+  }
+
+  /**
+   * <em>return expanded citation bar in HTML results</em><br>optional field<br>when enabled, the endpoint will return HTML data from the expanded citation bar;<br>default value: <code>false</code>
+   * @return expandCitations
+   */
+  @javax.annotation.Nullable
+  public Boolean getExpandCitations() {
+    return expandCitations;
+  }
+
+  public void setExpandCitations(Boolean expandCitations) {
+    this.expandCitations = expandCitations;
+  }
+
+
   public static final String SERIALIZED_NAME_TAG = "tag";
   @SerializedName(SERIALIZED_NAME_TAG)
   private String tag;
@@ -295,6 +318,7 @@ public class SerpGoogleAiModeLiveHtmlRequestInfo  {
         Objects.equals(this.languageCode, serpGoogleAiModeLiveHtmlRequestInfo.languageCode) &&
         Objects.equals(this.device, serpGoogleAiModeLiveHtmlRequestInfo.device) &&
         Objects.equals(this.os, serpGoogleAiModeLiveHtmlRequestInfo.os) &&
+        Objects.equals(this.expandCitations, serpGoogleAiModeLiveHtmlRequestInfo.expandCitations) &&
         Objects.equals(this.tag, serpGoogleAiModeLiveHtmlRequestInfo.tag);  
     
   }
@@ -305,7 +329,7 @@ public class SerpGoogleAiModeLiveHtmlRequestInfo  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(keyword, locationName, locationCode, locationCoordinate, languageName, languageCode, device, os, tag);
+  return Objects.hash(keyword, locationName, locationCode, locationCoordinate, languageName, languageCode, device, os, expandCitations, tag);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -328,6 +352,7 @@ public class SerpGoogleAiModeLiveHtmlRequestInfo  {
     sb.append("    languageCode: ").append(toIndentedString(languageCode)).append("\n");
     sb.append("    device: ").append(toIndentedString(device)).append("\n");
     sb.append("    os: ").append(toIndentedString(os)).append("\n");
+    sb.append("    expandCitations: ").append(toIndentedString(expandCitations)).append("\n");
     sb.append("    tag: ").append(toIndentedString(tag)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -367,6 +392,8 @@ public class SerpGoogleAiModeLiveHtmlRequestInfo  {
     openapiFields.add("device");
     
     openapiFields.add("os");
+    
+    openapiFields.add("expand_citations");
     
     openapiFields.add("tag");
     

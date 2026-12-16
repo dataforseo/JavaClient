@@ -269,9 +269,9 @@ public class MerchantAmazonProductsLiveAdvancedResultInfo  {
 
   public static final String SERIALIZED_NAME_CATEGORIES = "categories";
   @SerializedName(SERIALIZED_NAME_CATEGORIES)
-  private Object categories;
+  private List<String> categories;
 
-  public MerchantAmazonProductsLiveAdvancedResultInfo categories(Object categories) {
+  public MerchantAmazonProductsLiveAdvancedResultInfo categories(List<String> categories) {
     this.categories = categories;
     return this;
   }
@@ -281,11 +281,11 @@ public class MerchantAmazonProductsLiveAdvancedResultInfo  {
    * @return categories
    */
   @javax.annotation.Nullable
-  public Object getCategories() {
+  public List<String> getCategories() {
     return categories;
   }
 
-  public void setCategories(Object categories) {
+  public void setCategories(List<String> categories) {
     this.categories = categories;
   }
 

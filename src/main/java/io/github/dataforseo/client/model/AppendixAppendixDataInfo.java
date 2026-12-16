@@ -83,6 +83,29 @@ public class AppendixAppendixDataInfo  {
   }
 
 
+  public static final String SERIALIZED_NAME_GOTO_URL_CONVERTER = "goto_url_converter";
+  @SerializedName(SERIALIZED_NAME_GOTO_URL_CONVERTER)
+  private Double gotoUrlConverter;
+
+  public AppendixAppendixDataInfo gotoUrlConverter(Double gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+    return this;
+  }
+
+  /**
+   * 
+   * @return gotoUrlConverter
+   */
+  @javax.annotation.Nullable
+  public Double getGotoUrlConverter() {
+    return gotoUrlConverter;
+  }
+
+  public void setGotoUrlConverter(Double gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+  }
+
+
   public static final String SERIALIZED_NAME_STATUS = "status";
   @SerializedName(SERIALIZED_NAME_STATUS)
   private Double status;
@@ -174,6 +197,7 @@ public class AppendixAppendixDataInfo  {
 
         Objects.equals(this.userData, appendixAppendixDataInfo.userData) &&
         Objects.equals(this.errors, appendixAppendixDataInfo.errors) &&
+        Objects.equals(this.gotoUrlConverter, appendixAppendixDataInfo.gotoUrlConverter) &&
         Objects.equals(this.status, appendixAppendixDataInfo.status) &&
         Objects.equals(this.test, appendixAppendixDataInfo.test);  
     
@@ -185,7 +209,7 @@ public class AppendixAppendixDataInfo  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(userData, errors, status, test);
+  return Objects.hash(userData, errors, gotoUrlConverter, status, test);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -202,6 +226,7 @@ public class AppendixAppendixDataInfo  {
 
     sb.append("    userData: ").append(toIndentedString(userData)).append("\n");
     sb.append("    errors: ").append(toIndentedString(errors)).append("\n");
+    sb.append("    gotoUrlConverter: ").append(toIndentedString(gotoUrlConverter)).append("\n");
     sb.append("    status: ").append(toIndentedString(status)).append("\n");
     sb.append("    test: ").append(toIndentedString(test)).append("\n");
     sb.append("}");
@@ -230,6 +255,8 @@ public class AppendixAppendixDataInfo  {
     openapiFields.add("user_data");
     
     openapiFields.add("errors");
+    
+    openapiFields.add("goto_url_converter");
     
     openapiFields.add("status");
     

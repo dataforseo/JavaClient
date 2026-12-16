@@ -47,7 +47,7 @@ public class BrandEntities  {
   }
 
   /**
-   * <em>rank in the results</em>
+   * rank in the results
    * @return rank
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class BrandEntities  {
   }
 
   /**
-   * <em>source title</em>
+   * source title
    * @return title
    */
   @javax.annotation.Nullable
@@ -93,7 +93,7 @@ public class BrandEntities  {
   }
 
   /**
-   * <em>category of the brand</em>
+   * category of the brand
    * @return category
    */
   @javax.annotation.Nullable

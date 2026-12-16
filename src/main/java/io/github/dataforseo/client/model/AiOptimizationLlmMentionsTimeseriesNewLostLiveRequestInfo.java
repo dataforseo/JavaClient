@@ -76,7 +76,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>start date of the time range</em><br><strong>required field</strong><br>minimal value: <code>2025-08-01</code><br>date format: <code>'yyyy-mm-dd'</code>
+   * start date of the time rangerequired fieldminimal value: 2025-08-01date format: 'yyyy-mm-dd'
    * @return dateFrom
    */
   @javax.annotation.Nullable
@@ -99,7 +99,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>end date of the time range</em><br><strong>required field</strong><br><strong>Note:</strong>the value specified in <code>date_from</code> cannot exceed the value in <code>date_to</code><br>date format: <code>'yyyy-mm-dd'</code>
+   * end date of the time rangerequired fieldNote:the value specified in date_from cannot exceed the value in date_todate format: 'yyyy-mm-dd'
    * @return dateTo
    */
   @javax.annotation.Nullable
@@ -122,7 +122,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>timeseries range</em><br><strong>required field</strong><br>possible values:<br><code>day</code>, <code>week</code>, <code>month</code>, <code>year</code>
+   * timeseries rangerequired fieldpossible values:day, week, month, year
    * @return groupRange
    */
   @javax.annotation.Nullable
@@ -145,7 +145,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>full name of search location</em><br>optional field<br>if you use this field, you don't need to specify <code>location_code</code><br>if you don't specify this field, the <code>location_code</code> with <code class='long-string'>2840</code> value will be used by default;<br>you can receive the list of available locations of the search engine with their <code>location_name</code> by making a separate request to the <code>https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages</code><br><strong>Note: <code>chat_gpt</code> data is available for <code class='long-string'>United States</code> only
+   * full name of search locationoptional fieldif you use this field, you don't need to specify location_code;you can receive the list of available locations of the search engine with their location_name by making a separate request to the https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages
    * @return locationName
    */
   @javax.annotation.Nullable
@@ -168,7 +168,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>search location code</em><br>optional field<br>if you use this field, you don't need to specify <code>location_name</code><br>you can receive the list of available locations of the search engine with their <code>location_code</code> by making a separate request to the <code>https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages</code><br>default value: <code class='long-string'>2840</code><br><strong>Note: <code>chat_gpt</code> data is available for <code class='long-string'>2840</code> only
+   * search location codeoptional fieldif you use this field, you don't need to specify location_nameyou can receive the list of available locations of the search engine with their location_code by making a separate request to the https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages
    * @return locationCode
    */
   @javax.annotation.Nullable
@@ -191,7 +191,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>full name of search language</em><br>optional field<br>if you use this field, you don't need to specify <code>language_code</code>;<br>if you don't specify this field, the <code>language_code</code> with <code class='long-string'>en</code> value will be used by default;<br>you can receive the list of available languages of the search engine with their <code>language_name</code> by making a separate request to the <code>https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages</code><br><strong>Note: <code>chat_gpt</code> data is available for <code class='long-string'>English</code> only
+   * full name of search languageoptional fieldif you use this field, you don't need to specify language_code;you can receive the list of available languages of the search engine with their language_name by making a separate request to the https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages
    * @return languageName
    */
   @javax.annotation.Nullable
@@ -214,7 +214,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>search language code</em><br>optional field<br>if you use this field, you don't need to specify <code>language_name</code>;<br>you can receive the list of available languages of the search engine with their <code>language_code</code> by making a separate request to the <code>https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages</code><br>default value: <code class='long-string'>en</code><br><strong>Note: <code>chat_gpt</code> data is available for <code class='long-string'>en</code> only
+   * 'search language codeoptional fieldif you use this field, you don't need to specify language_name;you can receive the list of available languages of the search engine with their language_code by making a separate request to the https://api.dataforseo.com/v3/ai_optimization/llm_mentions/locations_and_languages
    * @return languageCode
    */
   @javax.annotation.Nullable
@@ -237,7 +237,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>target platform</em><br>optional field<br>possible values:<br><code>chat_gpt</code>, <code>google</code><br>default value: <code class='long-string'>google</code><br><strong>Note:</strong> if the <code>platform</code> is not specified, the data is returned for both platforms<br><strong>Note #2:</strong><code>chat_gpt</code> data is available for the <code>United States</code> and <code>English</code> only
+   * target platformoptional fieldpossible values:chat_gpt, googleNote: if the platform is not specified, the data is returned for both platforms
    * @return platform
    */
   @javax.annotation.Nullable
@@ -260,7 +260,7 @@ public class AiOptimizationLlmMentionsTimeseriesNewLostLiveRequestInfo  {
   }
 
   /**
-   * <em>user-defined task identifier</em><br>optional field<br><em>the character limit is 255</em><br>you can use this parameter to identify the task and match it with the result<br>you will find the specified <code>tag</code> value in the <code>data</code> object of the response
+   * user-defined task identifieroptional fieldthe character limit is 255you can use this parameter to identify the task and match it with the resultyou will find the specified tag value in the data object of the response
    * @return tag
    */
   @javax.annotation.Nullable

@@ -83,6 +83,29 @@ public class AppendixAppendixDaysRatesDataInfo  {
   }
 
 
+  public static final String SERIALIZED_NAME_GOTO_URL_CONVERTER = "goto_url_converter";
+  @SerializedName(SERIALIZED_NAME_GOTO_URL_CONVERTER)
+  private Double gotoUrlConverter;
+
+  public AppendixAppendixDaysRatesDataInfo gotoUrlConverter(Double gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+    return this;
+  }
+
+  /**
+   * 
+   * @return gotoUrlConverter
+   */
+  @javax.annotation.Nullable
+  public Double getGotoUrlConverter() {
+    return gotoUrlConverter;
+  }
+
+  public void setGotoUrlConverter(Double gotoUrlConverter) {
+    this.gotoUrlConverter = gotoUrlConverter;
+  }
+
+
 
   public AppendixAppendixDaysRatesDataInfo() {
   }
@@ -127,7 +150,8 @@ public class AppendixAppendixDaysRatesDataInfo  {
     return
 
         Objects.equals(this.userData, appendixAppendixDaysRatesDataInfo.userData) &&
-        Objects.equals(this.errors, appendixAppendixDaysRatesDataInfo.errors);  
+        Objects.equals(this.errors, appendixAppendixDaysRatesDataInfo.errors) &&
+        Objects.equals(this.gotoUrlConverter, appendixAppendixDaysRatesDataInfo.gotoUrlConverter);  
     
   }
 
@@ -137,7 +161,7 @@ public class AppendixAppendixDaysRatesDataInfo  {
 
   @Override
   public int hashCode() {
-  return Objects.hash(userData, errors);
+  return Objects.hash(userData, errors, gotoUrlConverter);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -154,6 +178,7 @@ public class AppendixAppendixDaysRatesDataInfo  {
 
     sb.append("    userData: ").append(toIndentedString(userData)).append("\n");
     sb.append("    errors: ").append(toIndentedString(errors)).append("\n");
+    sb.append("    gotoUrlConverter: ").append(toIndentedString(gotoUrlConverter)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -180,6 +205,8 @@ public class AppendixAppendixDaysRatesDataInfo  {
     openapiFields.add("user_data");
     
     openapiFields.add("errors");
+    
+    openapiFields.add("goto_url_converter");
     
 
     // a set of required properties/fields (JSON key names)

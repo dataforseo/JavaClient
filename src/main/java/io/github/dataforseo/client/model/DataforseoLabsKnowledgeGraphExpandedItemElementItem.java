@@ -85,23 +85,23 @@ public class DataforseoLabsKnowledgeGraphExpandedItemElementItem  extends BaseDa
 
   public static final String SERIALIZED_NAME_EXPANDED_ELEMENT = "expanded_element";
   @SerializedName(SERIALIZED_NAME_EXPANDED_ELEMENT)
-  private Object expandedElement;
+  private String expandedElement;
 
-  public DataforseoLabsKnowledgeGraphExpandedItemElementItem expandedElement(Object expandedElement) {
+  public DataforseoLabsKnowledgeGraphExpandedItemElementItem expandedElement(String expandedElement) {
     this.expandedElement = expandedElement;
     return this;
   }
 
   /**
-   * <em>link of the element</em>
+   * expanded element
    * @return expandedElement
    */
   @javax.annotation.Nullable
-  public Object getExpandedElement() {
+  public String getExpandedElement() {
     return expandedElement;
   }
 
-  public void setExpandedElement(Object expandedElement) {
+  public void setExpandedElement(String expandedElement) {
     this.expandedElement = expandedElement;
   }
 

@@ -47,7 +47,7 @@ public class AiOptimizationLlmMentionsHistoricalLiveResultInfo  {
   }
 
   /**
-   * <em>the number of resuts returned in the <code>items</code> array</em><br>
+   * the number of resuts returned in the items array
    * @return itemsCount
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class AiOptimizationLlmMentionsHistoricalLiveResultInfo  {
   }
 
   /**
-   * <em>array of historical mention metrics</em><br>contains objects with historical mention metrics for the specified target<br>each object contains aggregated mentions metrics for one calendar month
+   * array of historical mention metricscontains objects with historical mention metrics for the specified targeteach object contains aggregated mentions metrics for one calendar month
    * @return items
    */
   @javax.annotation.Nullable

@@ -116,7 +116,7 @@ public class SerpApiKnowledgeGraphHotelsBookingItemElementItem  extends BaseSerp
   }
 
   /**
-   * <em>starting date of stay</em><br>in the format “year-month-date”<br>example:<br>2019-11-15
+   * <em>starting date of stay</em><br>in the format 'year-month-date'<br>example:<br>2019-11-15
    * @return dateFrom
    */
   @javax.annotation.Nullable
@@ -139,7 +139,7 @@ public class SerpApiKnowledgeGraphHotelsBookingItemElementItem  extends BaseSerp
   }
 
   /**
-   * <em>ending date of stay</em><br>in the format “year-month-date”<br>example:<br>2019-11-17
+   * <em>ending date of stay</em><br>in the format 'year-month-date'<br>example:<br>2019-11-17
    * @return dateTo
    */
   @javax.annotation.Nullable

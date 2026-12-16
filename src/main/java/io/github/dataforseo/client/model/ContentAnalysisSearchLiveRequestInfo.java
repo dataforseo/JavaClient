@@ -47,7 +47,7 @@ public class ContentAnalysisSearchLiveRequestInfo  {
   }
 
   /**
-   * <em>target keyword</em><br><strong>required field</strong><br>UTF-8 encoding<br>the keywords will be converted to a lowercase format;<br><strong>Note</strong>: to match an exact phrase instead of a stand-alone keyword, use double quotes and backslashes; <br>example: <br>`'keyword': '\'tesla palo alto\''`<p>learn more about rules and limitations of <code>keyword</code> and <code>keywords</code> fields in DataForSEO APIs in this <a href='https://dataforseo.com/help-center/rules-and-limitations-of-keyword-and-keywords-fields-in-dataforseo-apis' rel='noopener noreferrer' target='_blank'>Help Center article</a>
+   * <em>target keyword</em><br><strong>required field</strong><br>UTF-8 encoding<br>the keywords will be converted to a lowercase format;<br><strong>Note</strong>: to match an exact phrase instead of a stand-alone keyword, use double quotes and backslashes; <br>example: <br>`'keyword': ''tesla palo alto''`<p>learn more about rules and limitations of <code>keyword</code> and <code>keywords</code> fields in DataForSEO APIs in this <a href='https://dataforseo.com/help-center/rules-and-limitations-of-keyword-and-keywords-fields-in-dataforseo-apis' rel='noopener noreferrer' target='_blank'>Help Center article</a>
    * @return keyword
    */
   @javax.annotation.Nullable
@@ -70,7 +70,7 @@ public class ContentAnalysisSearchLiveRequestInfo  {
   }
 
   /**
-   * <em>target keyword fields and target keywords</em><br>optional field<br>use this parameter to filter the dataset by keywords that certain fields should contain;<br>fields you can specify: <code>title</code>, <code>main_title</code>, <code>previous_title</code>, <code>snippet</code><br>you can indicate several fields;<br><strong>Note</strong>: to match an exact phrase instead of a stand-alone keyword, use double quotes and backslashes; <br>example:<br>`'keyword_fields': {<br>'snippet': '\'logitech mouse\'',<br>'main_title': 'sale'<br>}'`
+   * <em>target keyword fields and target keywords</em><br>optional field<br>use this parameter to filter the dataset by keywords that certain fields should contain;<br>fields you can specify: <code>title</code>, <code>main_title</code>, <code>previous_title</code>, <code>snippet</code><br>you can indicate several fields;<br><strong>Note</strong>: to match an exact phrase instead of a stand-alone keyword, use double quotes and backslashes; <br>example:<br>`'keyword_fields': {<br>'snippet': ''logitech mouse'',<br>'main_title': 'sale'<br>}'`
    * @return keywordFields
    */
   @javax.annotation.Nullable
@@ -185,7 +185,7 @@ public class ContentAnalysisSearchLiveRequestInfo  {
   }
 
   /**
-   * <em>results sorting rules</em><br>optional field<br>you can use the same values as in the <code>filters</code> array to sort the results<br>possible sorting types:<br><code>asc</code> - results will be sorted in the ascending order<br><code>desc</code> - results will be sorted in the descending order<br>you should use a comma to set up a sorting type<br>example:<br><code>['content_info.sentiment_connotations.anger,desc']</code><br>default rule:<br><code>['content_info.sentiment_connotations.anger,desc']</code><br><strong>note that you can set no more than three sorting rules in a single request</strong><br>you should use a comma to separate several sorting rules<br>example:<br><code>['content_info.sentiment_connotations.anger,desc','keyword_data.keyword_info.cpc,desc']</code>
+   * <em>results sorting rules</em><br>optional field<br>you can use the same values as in the <code>filters</code> array to sort the results<br>possible sorting types:<br><code>asc</code> - results will be sorted in the ascending order<br><code>desc</code> - results will be sorted in the descending order<br>you should use a comma to set up a sorting type<br>example:<br><code>['content_info.sentiment_connotations.anger,desc']</code><br>default rule:<br><code>['content_info.sentiment_connotations.anger,desc']</code><br><strong>note that you can set no more than three sorting rules in a single request</strong><br>you should use a comma to separate several sorting rules<br>example:<br><code>['content_info.sentiment_connotations.anger,desc','keyword_data.keyword_info.cpc,desc']</code><br><strong>Note:</strong> the <code>content_info.snippet</code> field cannot be used for sorting results
    * @return orderBy
    */
   @javax.annotation.Nullable
