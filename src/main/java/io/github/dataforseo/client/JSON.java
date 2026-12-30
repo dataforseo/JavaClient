@@ -573,8 +573,8 @@ public class JSON {
 
     private static String getDiscriminatorValue(JsonElement readElement, String discriminatorField) {
         JsonElement element = readElement.getAsJsonObject().get(discriminatorField);
-        if (null == element) {
-            throw new IllegalArgumentException("missing discriminator field: <" + discriminatorField + ">");
+        if (null == element || element.isJsonNull()) {
+            return null;
         }
         return element.getAsString();
     }
@@ -584,14 +584,11 @@ public class JSON {
      *
      * @param classByDiscriminatorValue The map of discriminator values to Java classes.
      * @param discriminatorValue The value of the OpenAPI discriminator in the input data.
-     * @return The Java class that implements the OpenAPI schema
+     * @return The Java class that implements the OpenAPI schema, or null for an unknown value,
+     *         in which case gson-fire deserializes the element into the base class
      */
     private static Class getClassByDiscriminator(Map classByDiscriminatorValue, String discriminatorValue) {
-        Class clazz = (Class) classByDiscriminatorValue.get(discriminatorValue);
-        if (null == clazz) {
-            throw new IllegalArgumentException("cannot determine model class of name: <" + discriminatorValue + ">");
-        }
-        return clazz;
+        return (Class) classByDiscriminatorValue.get(discriminatorValue);
     }
 
     static {
